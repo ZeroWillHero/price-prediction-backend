@@ -95,6 +95,49 @@ def add_lagged_exog_features(
     return df
 
 
+def add_production_phase_features(
+    df: pd.DataFrame, group_col: str = "vegetable", date_col: str = "week_start"
+) -> pd.DataFrame:
+    """GBM-only ("Family C") features that enrich the single
+    `last_season_production_mt` value already in the panel with *where in
+    the season* a given week falls:
+
+    - `weeks_into_season`: weeks elapsed since the current Yala/Maha season
+      started (pure calendar arithmetic -- deterministic, but kept GBM-only
+      since it's meaningless without the production context it accompanies).
+    - `season_phase_{early,mid,late}`: one-hot phase within the ~26-week
+      season.
+    - `production_intensity`: `last_season_production_mt` normalized by the
+      *expanding* max seen so far per vegetable (not the global max, which
+      would leak future harvest sizes into how past rows are scaled).
+
+    Season boundaries match `src/data/build_panel.py`'s
+    `SEASON_END_MONTH_DAY`: Yala = Apr-Sep (ends Sep 30), Maha = Oct-Mar
+    (ends Mar 31, spanning the year boundary).
+    """
+    df = df.sort_values([group_col, date_col]).copy()
+    dates = df[date_col]
+    year, month = dates.dt.year, dates.dt.month
+
+    is_yala = month.between(4, 9)
+    yala_start = pd.to_datetime(year.astype(str) + "-04-01")
+    maha_start = pd.to_datetime(np.where(month >= 10, year, year - 1).astype(str) + "-10-01")
+    season_start = pd.DatetimeIndex(np.where(is_yala, yala_start, maha_start))
+
+    weeks_into_season = ((dates - season_start).dt.days // 7).clip(lower=0)
+    phase_ratio = weeks_into_season / 26  # both seasons run ~26 weeks
+    season_phase = pd.cut(phase_ratio, bins=[-0.01, 0.33, 0.67, np.inf], labels=["early", "mid", "late"])
+
+    df["weeks_into_season"] = weeks_into_season
+    for phase in ["early", "mid", "late"]:
+        df[f"season_phase_{phase}"] = (season_phase == phase).astype(int)
+
+    expanding_max = df.groupby(group_col)["last_season_production_mt"].transform(lambda s: s.expanding().max())
+    df["production_intensity"] = (df["last_season_production_mt"] / expanding_max.replace(0, np.nan)).fillna(0)
+
+    return df
+
+
 def add_multistep_targets(
     df: pd.DataFrame, target_col: str = "retail_price", group_col: str = "vegetable", horizons=(1, 2, 3, 4)
 ) -> tuple[pd.DataFrame, list[str]]:
@@ -123,6 +166,7 @@ def build_feature_matrix(
     df = add_lag_features(df, target_col="wholesale_price", group_col=group_col)
     df = add_rolling_features(df, target_col=target_col, group_col=group_col)
     df = add_lagged_exog_features(df, group_col=group_col)
+    df = add_production_phase_features(df, group_col=group_col)
     df, target_cols = add_multistep_targets(df, target_col=target_col, group_col=group_col, horizons=horizons)
 
     feature_cols = [
@@ -131,7 +175,8 @@ def build_feature_matrix(
         if c.endswith(tuple(f"_lag{lag}" for lag in set(DEFAULT_LAGS) | set(DEFAULT_EXOG_LAGS)))
         or c.startswith("fourier_")
         or c.endswith(("rollmean4", "rollmean12", "rollstd4", "rollstd12"))
-        or c in ("week_of_year", "month", "quarter")
+        or c in ("week_of_year", "month", "quarter", "weeks_into_season", "production_intensity")
+        or c.startswith("season_phase_")
     ]
     return df, feature_cols, target_cols
 

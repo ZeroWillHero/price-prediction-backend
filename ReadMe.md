@@ -49,9 +49,10 @@ See [MODEL_TRAINING.md](MODEL_TRAINING.md) for a full from-scratch walkthrough o
 
 1. **Cleaning & alignment** (`src/data/`, `process_data.ipynb`) — each source is parsed and resampled to a common weekly (`W-MON`) calendar. Production data (annual/seasonal) is folded in as a "last completed season" feature, using each season's actual harvest-end date plus a reporting lag, so no in-progress or future season ever leaks into a given week's row.
 2. **EDA** (`process_data.ipynb`) — trend/seasonality via STL decomposition, stationarity via ADF/KPSS, autocorrelation via ACF/PACF, and correlation of price against fuel/weather/production (same-week and lagged).
-3. **Feature engineering** (`src/features/engineering.py`) — two families, kept deliberately separate:
-   - **Fourier terms** (deterministic, known for any future week) — used as SARIMAX's exogenous input to capture the annual cycle without an unstable native `m=52` seasonal fit.
-   - **Lags / rolling stats / lagged exogenous** (fuel, weather, production) — only ever built from information available at or before the forecast origin, so the ML and hybrid models never see future values.
+3. **Feature engineering** (`src/features/engineering.py`) — three families, kept deliberately separate:
+   - **Family A — Fourier/calendar terms** (deterministic, known for any future week) — used as SARIMAX's exogenous input to capture the annual cycle without an unstable native `m=52` seasonal fit. SARIMAX deliberately gets nothing else: lagged weather was considered and rejected, since a 4-week-ahead forecast would still need future weather values one step further out, reintroducing the leakage this split exists to prevent.
+   - **Family B — lags / rolling stats / lagged exogenous** (fuel, weather, production) — only ever built from information available at or before the forecast origin, so the ML and hybrid models never see future values.
+   - **Family C — production-phase features** (GBM-only): `weeks_into_season`, `season_phase_{early,mid,late}`, `production_intensity` — richer signal from the same leak-safe production data (`production_intensity` normalizes by an *expanding* max, not the global max, to avoid leaking future harvest sizes).
 4. **Models** (`src/models/`), trained separately per vegetable:
    - **SARIMAX** — order chosen by a small AIC grid search, with Fourier exog for seasonality.
    - **XGBoost / CatBoost** — direct multi-step: one regressor per horizon (`t+1`...`t+4`), avoiding recursive error compounding.
@@ -66,9 +67,9 @@ See [MODEL_TRAINING.md](MODEL_TRAINING.md) for a full from-scratch walkthrough o
 | Leeks | SARIMAX | 9.8% |
 | Snake Gourd | SARIMAX | 10.9% |
 | Cabbage | SARIMAX | 12.8% |
-| Pumpkin | CatBoost | 13.1% |
-| Brinjals | XGBoost | 16.1% |
-| Carrot | XGBoost | 18.3% |
+| Pumpkin | SARIMAX | 13.1% |
+| Brinjals | XGBoost | 15.9% |
+| Carrot | XGBoost | 18.0% |
 
 Notable finding: **neither hybrid model won for any vegetable** — both hybrids were consistently beaten by at least one of their own component models. The hybrid's residual target is trained against SARIMAX's one-step in-sample fitted value (a documented simplification, not a true dynamic multi-horizon forecast), and that mismatch appears to cost more than the residual correction gains. Carrot is the clear outlier in forecast difficulty and is worth further investigation (e.g. more volatile supply/import exposure) before relying on its forecasts operationally.
 
@@ -76,7 +77,7 @@ Full metric tables, comparison plots, and the persisted winning model per vegeta
 
 ## Deeper evaluation
 
-`src/model_evaluation.ipynb` goes past the headline MAPE table: per-horizon breakdown (does accuracy degrade smoothly from week 1 to week 4?), model diagnostics (SARIMAX residual white-noise checks via Ljung-Box, XGBoost/CatBoost feature importance), and a Diebold-Mariano statistical significance test of the selected winner against every alternative. Key result: **out of 96 winner-vs-challenger significance tests, only 3 were statistically significant** — most model rankings in the table above reflect the best point estimate, not a provably superior model. Full walkthrough and findings in [MODEL_EVALUATION.md](MODEL_EVALUATION.md).
+`src/model_evaluation.ipynb` goes past the headline MAPE table: per-horizon breakdown (does accuracy degrade smoothly from week 1 to week 4?), model diagnostics (SARIMAX residual white-noise checks via Ljung-Box, XGBoost/CatBoost feature importance grouped by Family A/B/C), and a Diebold-Mariano statistical significance test of the selected winner against every alternative. Key result: **out of 96 winner-vs-challenger significance tests, only 5 were statistically significant** — most model rankings in the table above reflect the best point estimate, not a provably superior model. Full walkthrough and findings in [MODEL_EVALUATION.md](MODEL_EVALUATION.md).
 
 ## Installation
 ``` bash

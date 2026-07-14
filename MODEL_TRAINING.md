@@ -49,9 +49,9 @@ The result of this stage is one flat table: one row per `(vegetable, week_start)
 
 ---
 
-## 4. Feature engineering: two families, kept strictly separate
+## 4. Feature engineering: three families, kept strictly separate
 
-All of this lives in `src/features/engineering.py`. The central design rule: **never let a model see, directly or indirectly, information it couldn't actually have at forecast time.** That rule splits every feature into one of two families:
+All of this lives in `src/features/engineering.py`. The central design rule: **never let a model see, directly or indirectly, information it couldn't actually have at forecast time.** That rule splits every feature into one of three families:
 
 ### Family A — Deterministic (safe for *any* future date)
 
@@ -67,9 +67,21 @@ Also included: plain calendar features (`week_of_year`, `month`, `quarter`) — 
 
 **Multi-step targets**: `retail_price_h{1,2,3,4}` — the actual future price, 1 to 4 weeks ahead, computed by shifting the target column *backward* in time within each vegetable's series.
 
+### Family C — Production-phase (GBM-only, richer signal from the same leak-safe production data)
+
+`add_production_phase_features()` enriches the single lagged `last_season_production_mt` value with *where in the season* a given week falls, all still leak-safe:
+
+- **`weeks_into_season`**: weeks elapsed since the current Yala/Maha season started — pure calendar arithmetic against the same season boundaries `build_panel.py` already uses (Yala ends Sep 30, Maha ends Mar 31).
+- **`season_phase_{early,mid,late}`**: one-hot phase within the ~26-week season (early/mid/late thirds).
+- **`production_intensity`**: `last_season_production_mt` normalized by the *expanding* max seen so far per vegetable — deliberately not the global max, which would leak how large future harvests turn out to be into how past rows get scaled.
+
+These are GBM-only, not SARIMAX-only-Fourier-compatible, since they're only meaningful alongside the production context they accompany.
+
 ### Why this split exists
 
 SARIMAX needs future-dated exogenous values to forecast more than one step ahead. If you gave it real future fuel/weather data during evaluation, you'd be testing something you can't reproduce in production (you don't have next month's rainfall). So SARIMAX's exog is restricted to the one thing you *can* always know in advance — the calendar. XGBoost and CatBoost don't have that constraint in the same way, but by restricting them to lagged-only features, all 5 models end up evaluated on a level, realistic playing field: nothing anywhere in the pipeline "knows" something it wouldn't know in real deployment.
+
+**A design choice made explicitly, not by omission**: giving SARIMAX lagged weather (in addition to Fourier terms) was considered and rejected. It looks safe at first glance -- "it's lagged, not future" -- but for a 4-week-ahead forecast, predicting `t+2` from a `weather_lag1` exog value means SARIMAX needs weather at `t+1`, which is *still in the future* relative to the forecast origin `t`. That's exactly the look-ahead leakage this whole family split exists to prevent, just one step removed. SARIMAX stays Fourier-only; weather stays lagged-only for the GBM/hybrid models instead.
 
 ---
 
@@ -89,7 +101,7 @@ SARIMAX ("Seasonal ARIMA with eXogenous regressors") is a classical statistical 
 
 Both are gradient-boosted decision tree ensembles — they build many shallow trees sequentially, each one correcting the previous ensemble's errors. They're used here in a **direct multi-step** setup: instead of one model recursively feeding its own 1-week prediction back in as input for the 2-week prediction (which compounds error fast), **four independent regressors are trained per vegetable, one per horizon**. `model_h1` is trained to predict `price(t+1)` straight from features at `t`; `model_h4` is trained to predict `price(t+4)` straight from features at `t`. Each horizon gets its own, separately-optimized model.
 
-- **Features**: all of Family A + Family B from §4 — Fourier, calendar, price lags/rolling stats, lagged fuel/weather/production. This is the full feature set; SARIMAX only sees a fraction of it.
+- **Features**: all of Family A + Family B + Family C from §4 — Fourier, calendar, price lags/rolling stats, lagged fuel/weather/production, and the production-phase features. This is the full feature set; SARIMAX only sees a fraction of it.
 - **Hyperparameters**: fixed, modest settings for both (300 trees, depth 4, learning rate 0.05, some subsampling) — chosen to avoid overfitting on ~450-500 training rows per vegetable rather than to squeeze out maximum accuracy; not tuned per-vegetable.
 - **A leakage bug found and fixed here**: naively taking "the last row of a training slice" and reading off its `price_h4` column is dangerous — that column's *value* was computed by looking 4 rows ahead in the *full* series, which may fall outside the current training slice (i.e., in the test period). The fix (`DirectMultiStepGBM.fit`): for horizon `h`, only rows whose target position is still inside the training slice are used, i.e. the last `h` rows are dropped from that horizon's training set. Each horizon effectively gets a very slightly different, correctly-trimmed training set.
 
@@ -110,11 +122,11 @@ The idea: let SARIMAX handle what it's naturally good at — trend and seasonali
 
 ## 6. Data-per-model, at a glance
 
-| Model | Price history | Fourier/calendar | Lagged fuel/weather/production |
-|---|---|---|---|
-| SARIMAX | own series only | ✅ | ❌ |
-| XGBoost / CatBoost | ✅ (lags + rolling stats) | ✅ | ✅ |
-| Hybrids | via SARIMAX component + residual model | ✅ | ✅ (in the residual model) |
+| Model | Price history | Fourier/calendar (A) | Lagged fuel/weather/production (B) | Production-phase (C) |
+|---|---|---|---|---|
+| SARIMAX | own series only | ✅ | ❌ | ❌ |
+| XGBoost / CatBoost | ✅ (lags + rolling stats) | ✅ | ✅ | ✅ |
+| Hybrids | via SARIMAX component + residual model | ✅ | ✅ (in the residual model) | ✅ (in the residual model) |
 
 ---
 
@@ -148,20 +160,21 @@ For each vegetable: rank the 5 models by holdout MAPE (averaged across the 4-wee
 
 ---
 
-## 10. Actual results (last run)
+## 10. Actual results (last run, with Family C production-phase features)
 
 | Vegetable | Winner | Holdout MAPE |
 |---|---|---|
 | Leeks | SARIMAX | 9.8% |
 | Snake Gourd | SARIMAX | 10.9% |
 | Cabbage | SARIMAX | 12.8% |
-| Pumpkin | CatBoost | 13.1% |
-| Brinjals | XGBoost | 16.1% |
-| Carrot | XGBoost | 18.3% |
+| Pumpkin | SARIMAX | 13.1% |
+| Brinjals | XGBoost | 15.9% |
+| Carrot | XGBoost | 18.0% |
 
 Full per-horizon breakdowns, comparison plots (`holdout_mape_comparison.png`, `holdout_actual_vs_predicted.png`), and every backtest prediction (`backtest_results.csv`) are in `models/`, written by `model_training.ipynb`. The winning model per vegetable, refit on all available data, is saved as `models/<vegetable>_best_model.joblib`.
 
 **Takeaways worth remembering:**
-- SARIMAX wins where the annual cycle + fuel-price relationship (found in §3) is doing most of the explanatory work, without needing the full ML feature set.
+- SARIMAX wins where the annual cycle + fuel-price relationship (found in §3) is doing most of the explanatory work, without needing the full ML feature set — now 4 of 6 vegetables (Cabbage, Leeks, Pumpkin, Snake Gourd).
 - XGBoost wins where price behavior is less cleanly seasonal/linear (Carrot, notably, is also the hardest vegetable to predict overall — 18-31% MAPE across every model type, likely more volatile supply).
 - The hybrids never won — see §5 for why, and treat that as a real finding rather than something to "fix" without first testing whether a true dynamic residual target changes the outcome.
+- **Adding Family C didn't uniformly help.** Brinjals' and Carrot's XGBoost improved slightly (16.1%→15.9%, 18.3%→18.0%); Pumpkin's CatBoost got *worse* (13.1%→13.8%), enough that Pumpkin's winner flipped from CatBoost to SARIMAX. `model_evaluation.ipynb`'s feature-family importance breakdown shows Family C draws real weight in some models (up to ~23% for Pumpkin's XGBoost) without that translating into a win — a reminder that "the model uses this feature a lot" and "this feature improves accuracy" aren't the same claim, and why every change here gets re-backtested rather than assumed to help.
