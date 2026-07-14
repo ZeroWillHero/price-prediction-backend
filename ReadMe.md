@@ -1,6 +1,6 @@
 # **Vegetable Price Prediction model ( Hybrid Architecture )**
 
-Weekly retail-price forecasting (4 weeks ahead) for six Sri Lankan vegetables — Brinjals, Cabbage, Carrot, Leeks, Pumpkin, and Snake Gourd — combining a statistical time-series model (SARIMAX) with gradient-boosted trees (XGBoost, CatBoost), evaluated both standalone and as residual-correction hybrids.
+Weekly retail-price forecasting (4 weeks ahead) for six Sri Lankan vegetables — Brinjals, Cabbage, Carrot, Leeks, Pumpkin, and Snake Gourd — combining a statistical time-series model (SARIMAX) with gradient-boosted trees (XGBoost, CatBoost), evaluated both standalone and as 4 hybrid variants (additive residual correction, corrected-horizon residual correction, feature fusion, and a learned blend).
 
 ## Project structure
 
@@ -21,7 +21,7 @@ research/
     models/
       sarimax_model.py             SARIMAX with AIC order search + Fourier seasonality
       gbm_models.py                 direct multi-step XGBoost / CatBoost
-      hybrid.py                     SARIMAX + GBM residual-correction hybrid
+      hybrid.py                     SARIMAX + GBM hybrids (4 variants -- see Methodology)
     evaluation/
       metrics.py                    MAE / RMSE / MAPE + walk-forward backtest harness
     process_data.ipynb             Objectives 1-2: EDA, trends/patterns, data alignment
@@ -56,7 +56,7 @@ See [MODEL_TRAINING.md](MODEL_TRAINING.md) for a full from-scratch walkthrough o
 4. **Models** (`src/models/`), trained separately per vegetable:
    - **SARIMAX** — order chosen by a small AIC grid search, with Fourier exog for seasonality.
    - **XGBoost / CatBoost** — direct multi-step: one regressor per horizon (`t+1`...`t+4`), avoiding recursive error compounding.
-   - **SARIMAX+XGBoost / SARIMAX+CatBoost** — SARIMAX fits trend+seasonality; the GBM learns to predict SARIMAX's residual from the lag/rolling/exogenous features; final forecast = SARIMAX forecast + residual correction.
+   - **SARIMAX+XGBoost / SARIMAX+CatBoost, 4 hybrid variants each** — the original additive residual-correction hybrid (SARIMAX forecast + GBM-predicted residual, residual anchored to SARIMAX's one-step fitted value), a corrected-horizon residual variant (same idea, residual anchored to SARIMAX's true dynamic h-step forecast instead), a feature-fusion variant (SARIMAX's forecast fed to the GBM as an extra input, no residual target), and a learned-blend variant (fitted Ridge weights combining SARIMAX's and the GBM's forecasts). See [MODEL_TRAINING.md](MODEL_TRAINING.md) §5 for why all four exist and what each one actually buys.
 5. **Evaluation** (`src/evaluation/metrics.py`, `model_training.ipynb`) — walk-forward (expanding-window) backtesting across multiple folds, plus a final chronological 52-week holdout as the headline comparison. Metrics: MAE, RMSE, MAPE, per vegetable/model/horizon.
 6. **Selection** — lowest holdout MAPE (averaged across the 4-week horizon) wins per vegetable; ties within ~1.5 MAPE points are broken toward the simpler (non-hybrid) model.
 
@@ -66,12 +66,12 @@ See [MODEL_TRAINING.md](MODEL_TRAINING.md) for a full from-scratch walkthrough o
 |---|---|---|
 | Leeks | SARIMAX | 9.8% |
 | Snake Gourd | SARIMAX | 10.9% |
-| Cabbage | SARIMAX | 12.8% |
+| Cabbage | SARIMAX+CatBoost (dyn-resid) | 11.2% |
 | Pumpkin | SARIMAX | 13.1% |
 | Brinjals | XGBoost | 15.9% |
 | Carrot | XGBoost | 18.0% |
 
-Notable finding: **neither hybrid model won for any vegetable** — both hybrids were consistently beaten by at least one of their own component models. The hybrid's residual target is trained against SARIMAX's one-step in-sample fitted value (a documented simplification, not a true dynamic multi-horizon forecast), and that mismatch appears to cost more than the residual correction gains. Carrot is the clear outlier in forecast difficulty and is worth further investigation (e.g. more volatile supply/import exposure) before relying on its forecasts operationally.
+Notable finding: the original additive hybrid's residual target was trained against SARIMAX's one-step in-sample fitted value for every horizon (a documented simplification, not a true dynamic multi-horizon forecast) — and on the first run, that mismatch cost more than the residual correction gained, with **neither original hybrid winning for any vegetable**. Fixing that mismatch (`HybridForecasterDynamicResidual`, anchoring the residual to SARIMAX's true dynamic h-step forecast) changed the outcome: it's now the best point estimate for Brinjals, Cabbage, and Leeks, and **wins outright for Cabbage** even after the simplicity tie-break (11.2% vs. plain SARIMAX's 12.8%). A feature-fusion variant (SARIMAX's forecast as an extra GBM input) had the best point estimate for Pumpkin. A learned-blend variant, despite looking like the safest design on paper, underperformed its own components everywhere it was tried — likely too little validation data for a stable fit. See [MODEL_TRAINING.md](MODEL_TRAINING.md) §5/§10 for the full breakdown. Carrot remains the clear outlier in forecast difficulty and is worth further investigation (e.g. more volatile supply/import exposure) before relying on its forecasts operationally.
 
 Full metric tables, comparison plots, and the persisted winning model per vegetable are written to `models/` by `model_training.ipynb`.
 
@@ -94,5 +94,5 @@ On macOS, `xgboost`/`catboost` also require the OpenMP runtime, which isn't inst
 
 1. `utils/fetch_weather_data.py` — only needed to (re)fetch `data/weather_data.csv`.
 2. `src/process_data.ipynb` — run top to bottom: EDA + builds `data/processed_weekly_panel.csv`.
-3. `src/model_training.ipynb` — run top to bottom: backtests all 6 vegetables x 5 model types (~12 minutes) and writes results/plots/models to `models/`.
+3. `src/model_training.ipynb` — run top to bottom: backtests all 6 vegetables x 11 model types (~40 minutes) and writes results/plots/models to `models/`.
 4. `src/model_evaluation.ipynb` — run top to bottom (needs step 3's outputs first, ~1 minute): per-horizon breakdown, model diagnostics, and Diebold-Mariano significance testing. See [MODEL_EVALUATION.md](MODEL_EVALUATION.md).

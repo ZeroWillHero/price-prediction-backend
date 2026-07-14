@@ -5,7 +5,8 @@
       "Skill(code-review)",
       "Skill(code-review:*)",
       "Bash(find /Users/chameera/Desktop/research -iname \"CLAUDE.md\" -o -iname \"CLAUDE.local.md\" 2>/dev/null *)",
-      "Read(//Users/chameera/.claude/**)"
+      "Read(//Users/chameera/.claude/**)",
+      "Bash(/opt/anaconda3/envs/vege-predict/bin/python)"
     ]
   },
   "hooks": {

@@ -12,7 +12,7 @@ XGB_PARAMS = dict(n_estimators=300, max_depth=4, learning_rate=0.05, subsample=0
 CATBOOST_PARAMS = dict(iterations=300, depth=4, learning_rate=0.05, random_seed=42, verbose=False)
 
 
-def _make_regressor(model_type: str):
+def make_regressor(model_type: str):
     if model_type == "xgboost":
         return XGBRegressor(**XGB_PARAMS)
     if model_type == "catboost":
@@ -42,7 +42,7 @@ class DirectMultiStepGBM:
             y = usable[f"{self.target_col}_h{h}"]
             X = usable[self.feature_cols]
             mask = y.notna() & X.notna().all(axis=1)
-            model = _make_regressor(self.model_type)
+            model = make_regressor(self.model_type)
             model.fit(X[mask], y[mask])
             self.models[h] = model
         self._last_row = train_df.iloc[-1]

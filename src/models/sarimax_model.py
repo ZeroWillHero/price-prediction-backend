@@ -67,3 +67,26 @@ class SarimaxForecaster:
     @property
     def fitted_values(self) -> np.ndarray:
         return self.results.fittedvalues
+
+    def dynamic_forecast_origins(self, horizons=(1, 2, 3, 4)) -> pd.DataFrame:
+        """For every origin `t` with enough in-sample room (`t + max(horizons)`
+        within the fitted series), the *true* dynamic h-step-ahead forecast
+        made from `t`: real data feeds the model through `t`, then the
+        model's own previous forecasts (not the true y) feed forward for
+        `t+1 .. t+h`, exactly mirroring what `.forecast()` does at genuine
+        out-of-sample time. Unlike `fitted_values` (a one-step-ahead anchor
+        used for every horizon -- see `HybridForecaster`'s docstring), this
+        gives a correctly-horizoned forecast at each origin, computed cheaply
+        by re-projecting the already-fitted model's state rather than
+        refitting. Returns a DataFrame with columns `h{h}` and one row per
+        origin `t = 0 .. n - max(horizons) - 1`.
+        """
+        n = len(self.results.fittedvalues)
+        max_h = max(horizons)
+        cols = {h: np.full(n - max_h, np.nan) for h in horizons}
+        for t in range(n - max_h):
+            pred = self.results.get_prediction(start=t + 1, end=t + max_h, dynamic=True)
+            mean = pred.predicted_mean
+            for h in horizons:
+                cols[h][t] = mean[h - 1]
+        return pd.DataFrame({f"h{h}": cols[h] for h in horizons})

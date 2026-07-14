@@ -1,6 +1,6 @@
 # Model Training — Full Walkthrough
 
-This document explains the whole modeling process behind `src/model_training.ipynb` from scratch: what data goes in, what techniques are applied and why, how each of the 5 models actually works, how they're trained and evaluated, and how the final model is picked. It assumes no prior context beyond basic familiarity with time series and machine learning.
+This document explains the whole modeling process behind `src/model_training.ipynb` from scratch: what data goes in, what techniques are applied and why, how each of the 11 models actually works, how they're trained and evaluated, and how the final model is picked. It assumes no prior context beyond basic familiarity with time series and machine learning.
 
 ---
 
@@ -8,14 +8,13 @@ This document explains the whole modeling process behind `src/model_training.ipy
 
 Predict **retail price, 4 weeks ahead**, weekly, separately for 6 vegetables (Brinjals, Cabbage, Carrot, Leeks, Pumpkin, Snake Gourd). "4 weeks ahead" means: given everything known up to week `t`, produce four numbers — predicted price at `t+1`, `t+2`, `t+3`, `t+4`.
 
-Five modeling approaches are trained and compared, per vegetable:
+Eleven modeling approaches are trained and compared, per vegetable:
 1. SARIMAX (pure statistical time series)
 2. XGBoost (pure machine learning)
 3. CatBoost (pure machine learning)
-4. SARIMAX + XGBoost (hybrid)
-5. SARIMAX + CatBoost (hybrid)
+4-11. SARIMAX + XGBoost / SARIMAX + CatBoost, in 4 hybrid architectures each (see §5): the original additive residual-correction hybrid, a corrected-horizon residual variant, a feature-fusion variant, and a learned-blend variant.
 
-That's 6 vegetables × 5 models = 30 trained model-sets, all built by the same walk-forward backtesting harness so they're comparable on equal terms.
+That's 6 vegetables × 11 models = 66 trained model-sets, all built by the same walk-forward backtesting harness so they're comparable on equal terms.
 
 ---
 
@@ -79,13 +78,13 @@ These are GBM-only, not SARIMAX-only-Fourier-compatible, since they're only mean
 
 ### Why this split exists
 
-SARIMAX needs future-dated exogenous values to forecast more than one step ahead. If you gave it real future fuel/weather data during evaluation, you'd be testing something you can't reproduce in production (you don't have next month's rainfall). So SARIMAX's exog is restricted to the one thing you *can* always know in advance — the calendar. XGBoost and CatBoost don't have that constraint in the same way, but by restricting them to lagged-only features, all 5 models end up evaluated on a level, realistic playing field: nothing anywhere in the pipeline "knows" something it wouldn't know in real deployment.
+SARIMAX needs future-dated exogenous values to forecast more than one step ahead. If you gave it real future fuel/weather data during evaluation, you'd be testing something you can't reproduce in production (you don't have next month's rainfall). So SARIMAX's exog is restricted to the one thing you *can* always know in advance — the calendar. XGBoost and CatBoost don't have that constraint in the same way, but by restricting them to lagged-only features, all 11 models end up evaluated on a level, realistic playing field: nothing anywhere in the pipeline "knows" something it wouldn't know in real deployment.
 
 **A design choice made explicitly, not by omission**: giving SARIMAX lagged weather (in addition to Fourier terms) was considered and rejected. It looks safe at first glance -- "it's lagged, not future" -- but for a 4-week-ahead forecast, predicting `t+2` from a `weather_lag1` exog value means SARIMAX needs weather at `t+1`, which is *still in the future* relative to the forecast origin `t`. That's exactly the look-ahead leakage this whole family split exists to prevent, just one step removed. SARIMAX stays Fourier-only; weather stays lagged-only for the GBM/hybrid models instead.
 
 ---
 
-## 5. The 5 models, in detail
+## 5. The 11 models, in detail
 
 ### SARIMAX — `src/models/sarimax_model.py`
 
@@ -114,9 +113,15 @@ The idea: let SARIMAX handle what it's naturally good at — trend and seasonali
 3. Train a GBM (direct multi-step, same mechanics as §5's plain GBM) to predict that residual from the lag/rolling/exogenous features.
 4. Final forecast = `SARIMAX's h-step forecast + GBM's predicted residual for that horizon`.
 
-**A documented simplification, stated plainly rather than hidden**: step 2 uses SARIMAX's *one-step* in-sample fitted value as the "anchor" for every horizon's residual target, rather than a true dynamic h-step-ahead forecast computed from every historical point (which would be far more computationally expensive — it's effectively a mini backtest just to build one training column). This is the standard, cheap version of this hybrid technique used in most of the literature on ARIMA+ML hybrids, but it does introduce a small mismatch between what the residual model was trained against and what it's corrected against at real inference time.
+**A documented simplification, stated plainly rather than hidden**: step 2 uses SARIMAX's *one-step* in-sample fitted value as the "anchor" for every horizon's residual target, rather than a true dynamic h-step-ahead forecast computed from every historical point. This is `HybridForecaster` — the original, cheapest version of this hybrid technique used in most of the literature on ARIMA+ML hybrids — and on the first run, **neither hybrid beat its own simpler components, for any of the 6 vegetables.**
 
-**Result of this design choice, observed empirically**: on the final holdout, **neither hybrid beat its own simpler components, for any of the 6 vegetables.** That's a legitimate finding, not a failure of the code — it says the extra complexity of residual-correction, at least with this cheap-anchor implementation, isn't earning its keep against directly-trained GBMs or a well-specified SARIMAX alone.
+That result stood as a legitimate finding rather than a bug, but it came with an open question (see the original §9 note): would fixing the one-step/multi-step mismatch actually change the outcome? Three follow-up variants were built and backtested side by side to find out:
+
+- **`HybridForecasterDynamicResidual`** — identical architecture, but step 2 anchors to SARIMAX's *true* dynamic h-step-ahead forecast (`SarimaxForecaster.dynamic_forecast_origins`) instead of the one-step fitted value. This re-projects the already-fitted model's Kalman state forward from every historical origin, cheaply (no refitting), to get a residual target that's actually horizon-correct.
+- **`HybridForecasterFeatureFusion`** — no residual target at all. SARIMAX's own h-step forecast is fed into the GBM as an extra input column, and the GBM predicts price directly, learning from data how much to trust SARIMAX per horizon/vegetable.
+- **`HybridForecasterBlend`** — a learned per-horizon linear blend (non-negative Ridge weights) of SARIMAX's and a plain GBM's forecasts, fit on a held-out validation tail, instead of a hard-coded 1:1 additive sum.
+
+**Result: fixing the mismatch mattered.** `HybridForecasterDynamicResidual` produced the best point-estimate MAPE for Brinjals, Cabbage, and Leeks, and for **Cabbage it wins outright even after the simplicity tie-break** (11.2% vs. plain SARIMAX's 12.8%) — the first genuine hybrid win in this project. `HybridForecasterFeatureFusion` had the best point estimate for Pumpkin. The original one-step-anchor `HybridForecaster` still never won anywhere, confirming the anchor was the actual problem, not "hybrids don't work here" in general. `HybridForecasterBlend`, despite looking like the lowest-risk design on paper (it can collapse to either component), underperformed both of its own components in every vegetable — its blend weights are fit on a validation slice as short as ~10-52 weeks depending on the fold, too little data for a stable 2-parameter regression. Full numbers in §10.
 
 ---
 
@@ -126,7 +131,7 @@ The idea: let SARIMAX handle what it's naturally good at — trend and seasonali
 |---|---|---|---|---|
 | SARIMAX | own series only | ✅ | ❌ | ❌ |
 | XGBoost / CatBoost | ✅ (lags + rolling stats) | ✅ | ✅ | ✅ |
-| Hybrids | via SARIMAX component + residual model | ✅ | ✅ (in the residual model) | ✅ (in the residual model) |
+| Hybrids (all 4 variants) | via SARIMAX component + GBM component | ✅ | ✅ (in the GBM component) | ✅ (in the GBM component) |
 
 ---
 
@@ -156,17 +161,17 @@ Computed per `(vegetable, model, horizon)` and averaged across horizons for the 
 
 ## 9. Model selection
 
-For each vegetable: rank the 5 models by holdout MAPE (averaged across the 4-week horizon), take the lowest, and — if any other model is within 1.5 MAPE points of it — prefer whichever of those close contenders is the *simpler* model (a single model over a hybrid), since the added complexity of a hybrid isn't worth carrying if it isn't clearly winning.
+For each vegetable: rank all 11 models (3 standalone + 4 hybrid variants x 2 GBM types) by holdout MAPE (averaged across the 4-week horizon), take the lowest, and — if any other model is within 1.5 MAPE points of it — prefer whichever of those close contenders is the *simpler* model (SARIMAX/XGBoost/CatBoost over any hybrid variant), since the added complexity of a hybrid isn't worth carrying if it isn't clearly winning.
 
 ---
 
-## 10. Actual results (last run, with Family C production-phase features)
+## 10. Actual results (last run, with Family C production-phase features + the 3 hybrid-fix variants)
 
 | Vegetable | Winner | Holdout MAPE |
 |---|---|---|
 | Leeks | SARIMAX | 9.8% |
 | Snake Gourd | SARIMAX | 10.9% |
-| Cabbage | SARIMAX | 12.8% |
+| Cabbage | SARIMAX+CatBoost (dyn-resid) | 11.2% |
 | Pumpkin | SARIMAX | 13.1% |
 | Brinjals | XGBoost | 15.9% |
 | Carrot | XGBoost | 18.0% |
@@ -174,7 +179,7 @@ For each vegetable: rank the 5 models by holdout MAPE (averaged across the 4-wee
 Full per-horizon breakdowns, comparison plots (`holdout_mape_comparison.png`, `holdout_actual_vs_predicted.png`), and every backtest prediction (`backtest_results.csv`) are in `models/`, written by `model_training.ipynb`. The winning model per vegetable, refit on all available data, is saved as `models/<vegetable>_best_model.joblib`.
 
 **Takeaways worth remembering:**
-- SARIMAX wins where the annual cycle + fuel-price relationship (found in §3) is doing most of the explanatory work, without needing the full ML feature set — now 4 of 6 vegetables (Cabbage, Leeks, Pumpkin, Snake Gourd).
-- XGBoost wins where price behavior is less cleanly seasonal/linear (Carrot, notably, is also the hardest vegetable to predict overall — 18-31% MAPE across every model type, likely more volatile supply).
-- The hybrids never won — see §5 for why, and treat that as a real finding rather than something to "fix" without first testing whether a true dynamic residual target changes the outcome.
+- SARIMAX wins where the annual cycle + fuel-price relationship (found in §3) is doing most of the explanatory work, without needing the full ML feature set — 3 of 6 vegetables now (Leeks, Pumpkin, Snake Gourd).
+- XGBoost wins where price behavior is less cleanly seasonal/linear (Brinjals, Carrot — Carrot notably is also the hardest vegetable to predict overall, 18-31% MAPE across every model type, likely more volatile supply).
+- **The hybrid one-step-anchor mismatch (§5) really was the problem.** After building `HybridForecasterDynamicResidual` (correct-horizon residual target), `HybridForecasterFeatureFusion` (SARIMAX forecast as a GBM input feature), and `HybridForecasterBlend` (learned linear blend) and re-backtesting all 11 model types, a hybrid variant won outright for Cabbage — `SARIMAX+CatBoost (dyn-resid)` at 11.2% MAPE, more than a full point better than plain SARIMAX's 12.8%. Dyn-resid also had the best point estimate for Brinjals and Leeks, and feature-fusion for Pumpkin, though the 1.5-point simplicity tie-break kept the simpler model for those three since the margin was too close to justify the extra complexity. The original one-step-anchor `HybridForecaster` still never won anywhere in this run, and the learned-blend variant underperformed its own components everywhere — see §5 for the full breakdown.
 - **Adding Family C didn't uniformly help.** Brinjals' and Carrot's XGBoost improved slightly (16.1%→15.9%, 18.3%→18.0%); Pumpkin's CatBoost got *worse* (13.1%→13.8%), enough that Pumpkin's winner flipped from CatBoost to SARIMAX. `model_evaluation.ipynb`'s feature-family importance breakdown shows Family C draws real weight in some models (up to ~23% for Pumpkin's XGBoost) without that translating into a win — a reminder that "the model uses this feature a lot" and "this feature improves accuracy" aren't the same claim, and why every change here gets re-backtested rather than assumed to help.

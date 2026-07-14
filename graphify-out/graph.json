@@ -114,6 +114,7 @@
       "_origin": "ast",
       "id": "src_init",
       "community": 14,
+      "community_name": "Package Init (models)",
       "norm_label": "__init__.py"
     },
     {
@@ -124,6 +125,7 @@
       "_origin": "ast",
       "id": "src_data_init",
       "community": 11,
+      "community_name": "Package Init (data)",
       "norm_label": "__init__.py"
     },
     {
@@ -134,6 +136,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "build_panel.py"
     },
     {
@@ -144,6 +147,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_seasonal_supply_feature",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "_seasonal_supply_feature()"
     },
     {
@@ -154,6 +158,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_py_dataframe",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "dataframe"
     },
     {
@@ -164,6 +169,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_py_datetimeindex",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "datetimeindex"
     },
     {
@@ -174,6 +180,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_py_series",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "series"
     },
     {
@@ -184,6 +191,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_build_weekly_panel",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "build_weekly_panel()"
     },
     {
@@ -194,6 +202,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_rationale_1",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "merge prices, fuel, weather, and production into one weekly (vegetable, week_sta"
     },
     {
@@ -204,6 +213,7 @@
       "_origin": "ast",
       "id": "src_data_build_panel_rationale_23",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "for each week, the national production total (mt) of the most     recently *comp"
     },
     {
@@ -214,6 +224,7 @@
       "_origin": "ast",
       "id": "src_data_load_fuel",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_fuel.py"
     },
     {
@@ -224,6 +235,7 @@
       "_origin": "ast",
       "id": "src_data_load_fuel_load_fuel",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_fuel()"
     },
     {
@@ -234,6 +246,7 @@
       "_origin": "ast",
       "id": "src_data_load_fuel_py_path",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "path"
     },
     {
@@ -244,6 +257,7 @@
       "_origin": "ast",
       "id": "src_data_load_fuel_py_dataframe",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "dataframe"
     },
     {
@@ -254,6 +268,7 @@
       "_origin": "ast",
       "id": "src_data_load_fuel_rationale_1",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load and clean data/fuel_data_weekly.csv."
     },
     {
@@ -264,6 +279,7 @@
       "_origin": "ast",
       "id": "src_data_load_prices",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_prices.py"
     },
     {
@@ -274,6 +290,7 @@
       "_origin": "ast",
       "id": "src_data_load_prices_load_prices",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_prices()"
     },
     {
@@ -284,6 +301,7 @@
       "_origin": "ast",
       "id": "src_data_load_prices_py_path",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "path"
     },
     {
@@ -294,6 +312,7 @@
       "_origin": "ast",
       "id": "src_data_load_prices_py_dataframe",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "dataframe"
     },
     {
@@ -304,6 +323,7 @@
       "_origin": "ast",
       "id": "src_data_load_prices_rationale_1",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load and clean data/vegetable_prices.csv: parse dates, and reindex each vegetabl"
     },
     {
@@ -313,7 +333,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_data_load_production",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_production.py"
     },
     {
@@ -323,7 +344,8 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "src_data_load_production_to_number",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "_to_number()"
     },
     {
@@ -333,7 +355,8 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "src_data_load_production_parse_file",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "_parse_file()"
     },
     {
@@ -343,7 +366,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_data_load_production_py_path",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "path"
     },
     {
@@ -353,7 +377,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_data_load_production_py_dataframe",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "dataframe"
     },
     {
@@ -363,7 +388,8 @@
       "source_location": "L128",
       "_origin": "ast",
       "id": "src_data_load_production_load_production_long",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_production_long()"
     },
     {
@@ -373,7 +399,8 @@
       "source_location": "L138",
       "_origin": "ast",
       "id": "src_data_load_production_load_production_national",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_production_national()"
     },
     {
@@ -383,7 +410,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_data_load_production_rationale_1",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "parse the wide, annual, per-district/season vegetable production csvs in data/ i"
     },
     {
@@ -393,7 +421,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "src_data_load_production_rationale_65",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "1,348.00' -> 1348.0; '' / '-' / 'n/a' -> 0.0 (matches the file's own     '0 - ne"
     },
     {
@@ -403,7 +432,8 @@
       "source_location": "L129",
       "_origin": "ast",
       "id": "src_data_load_production_rationale_129",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "tidy (vegetable, district, year, season, production_mt) long frame."
     },
     {
@@ -413,7 +443,8 @@
       "source_location": "L139",
       "_origin": "ast",
       "id": "src_data_load_production_rationale_139",
-      "community": 7,
+      "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "(vegetable, year, season, production_mt) national totals, summed     across dist"
     },
     {
@@ -424,6 +455,7 @@
       "_origin": "ast",
       "id": "src_data_load_weather",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_weather.py"
     },
     {
@@ -434,6 +466,7 @@
       "_origin": "ast",
       "id": "src_data_load_weather_load_weather_national_weekly",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load_weather_national_weekly()"
     },
     {
@@ -444,6 +477,7 @@
       "_origin": "ast",
       "id": "src_data_load_weather_py_path",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "path"
     },
     {
@@ -454,6 +488,7 @@
       "_origin": "ast",
       "id": "src_data_load_weather_py_dataframe",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "dataframe"
     },
     {
@@ -464,6 +499,7 @@
       "_origin": "ast",
       "id": "src_data_load_weather_rationale_1",
       "community": 0,
+      "community_name": "Weekly Panel Data Pipeline",
       "norm_label": "load data/weather_data.csv (daily, per-district) and aggregate to a national wee"
     },
     {
@@ -474,6 +510,7 @@
       "_origin": "ast",
       "id": "src_evaluation_init",
       "community": 12,
+      "community_name": "Package Init (evaluation)",
       "norm_label": "__init__.py"
     },
     {
@@ -484,6 +521,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "metrics.py"
     },
     {
@@ -494,6 +532,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_mae",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "mae()"
     },
     {
@@ -504,6 +543,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_rmse",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "rmse()"
     },
     {
@@ -514,6 +554,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_mape",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "mape()"
     },
     {
@@ -524,6 +565,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_summarize_metrics",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "summarize_metrics()"
     },
     {
@@ -534,6 +576,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_py_dataframe",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "dataframe"
     },
     {
@@ -544,6 +587,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_generate_origins",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "generate_origins()"
     },
     {
@@ -554,6 +598,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_walk_forward_backtest",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "walk_forward_backtest()"
     },
     {
@@ -564,6 +609,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_rationale_1",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "mae/rmse/mape metrics plus a walk-forward (expanding-window) backtest harness sh"
     },
     {
@@ -574,6 +620,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_rationale_23",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "results: columns [vegetable, model, horizon, y_true, y_pred].     returns per (v"
     },
     {
@@ -584,6 +631,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_rationale_59",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "fold cutoff positions `o`: train = df.iloc[:o] (rows 0..o-1, \"now\" is     row o-"
     },
     {
@@ -594,6 +642,7 @@
       "_origin": "ast",
       "id": "src_evaluation_metrics_rationale_75",
       "community": 3,
+      "community_name": "Evaluation Metrics & Backtesting",
       "norm_label": "veg_df: single-vegetable panel, sorted ascending by week_start, with     feature"
     },
     {
@@ -604,6 +653,7 @@
       "_origin": "ast",
       "id": "src_features_init",
       "community": 13,
+      "community_name": "Package Init (features)",
       "norm_label": "__init__.py"
     },
     {
@@ -614,6 +664,7 @@
       "_origin": "ast",
       "id": "src_features_engineering",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "engineering.py"
     },
     {
@@ -624,6 +675,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_add_calendar_features",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "add_calendar_features()"
     },
     {
@@ -634,6 +686,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_py_dataframe",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "dataframe"
     },
     {
@@ -644,6 +697,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_fourier_exog_for_dates",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "fourier_exog_for_dates()"
     },
     {
@@ -654,6 +708,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_py_datetimeindex",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "datetimeindex"
     },
     {
@@ -664,6 +719,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_add_fourier_features",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "add_fourier_features()"
     },
     {
@@ -674,6 +730,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_add_lag_features",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "add_lag_features()"
     },
     {
@@ -684,6 +741,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_add_rolling_features",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "add_rolling_features()"
     },
     {
@@ -694,26 +752,40 @@
       "_origin": "ast",
       "id": "src_features_engineering_add_lagged_exog_features",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "add_lagged_exog_features()"
+    },
+    {
+      "label": "add_production_phase_features()",
+      "file_type": "code",
+      "source_file": "src/features/engineering.py",
+      "source_location": "L98",
+      "_origin": "ast",
+      "id": "src_features_engineering_add_production_phase_features",
+      "community": 4,
+      "community_name": "Feature Engineering Functions",
+      "norm_label": "add_production_phase_features()"
     },
     {
       "label": "add_multistep_targets()",
       "file_type": "code",
       "source_file": "src/features/engineering.py",
-      "source_location": "L98",
+      "source_location": "L141",
       "_origin": "ast",
       "id": "src_features_engineering_add_multistep_targets",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "add_multistep_targets()"
     },
     {
       "label": "build_feature_matrix()",
       "file_type": "code",
       "source_file": "src/features/engineering.py",
-      "source_location": "L112",
+      "source_location": "L155",
       "_origin": "ast",
       "id": "src_features_engineering_build_feature_matrix",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "build_feature_matrix()"
     },
     {
@@ -724,6 +796,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_rationale_1",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "feature engineering for the weekly vegetable-price panel.  two families of featu"
     },
     {
@@ -734,6 +807,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_rationale_35",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "deterministic sin/cos harmonics of the annual cycle for arbitrary     (including"
     },
     {
@@ -744,6 +818,7 @@
       "_origin": "ast",
       "id": "src_features_engineering_rationale_48",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "deterministic sin/cos harmonics of the annual cycle -- always     computable for"
     },
     {
@@ -754,26 +829,40 @@
       "_origin": "ast",
       "id": "src_features_engineering_rationale_88",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "lag the exogenous drivers so the ml models only ever see values known     at (or"
     },
     {
-      "label": "Direct multi-step targets: target_col shifted -h within each     vegetable, i.e.",
+      "label": "GBM-only (\"Family C\") features that enrich the single     `last_season_productio",
       "file_type": "rationale",
       "source_file": "src/features/engineering.py",
       "source_location": "L101",
       "_origin": "ast",
       "id": "src_features_engineering_rationale_101",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
+      "norm_label": "gbm-only (\"family c\") features that enrich the single     `last_season_productio"
+    },
+    {
+      "label": "Direct multi-step targets: target_col shifted -h within each     vegetable, i.e.",
+      "file_type": "rationale",
+      "source_file": "src/features/engineering.py",
+      "source_location": "L144",
+      "_origin": "ast",
+      "id": "src_features_engineering_rationale_144",
+      "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "direct multi-step targets: target_col shifted -h within each     vegetable, i.e."
     },
     {
       "label": "Full feature build for the ML/hybrid stage. Returns     (df_with_features_and_ta",
       "file_type": "rationale",
       "source_file": "src/features/engineering.py",
-      "source_location": "L118",
+      "source_location": "L161",
       "_origin": "ast",
-      "id": "src_features_engineering_rationale_118",
+      "id": "src_features_engineering_rationale_161",
       "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "full feature build for the ml/hybrid stage. returns     (df_with_features_and_ta"
     },
     {
@@ -784,6 +873,7 @@
       "_origin": "ast",
       "id": "src_models_init",
       "community": 15,
+      "community_name": "Package Init (src)",
       "norm_label": "__init__.py"
     },
     {
@@ -793,18 +883,20 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_models_gbm_models",
-      "community": 2,
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "gbm_models.py"
     },
     {
-      "label": "_make_regressor()",
+      "label": "make_regressor()",
       "file_type": "code",
       "source_file": "src/models/gbm_models.py",
       "source_location": "L15",
       "_origin": "ast",
       "id": "src_models_gbm_models_make_regressor",
-      "community": 9,
-      "norm_label": "_make_regressor()"
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "make_regressor()"
     },
     {
       "label": "DirectMultiStepGBM",
@@ -814,6 +906,7 @@
       "_origin": "ast",
       "id": "src_models_gbm_models_directmultistepgbm",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "directmultistepgbm"
     },
     {
@@ -824,6 +917,7 @@
       "_origin": "ast",
       "id": "src_models_gbm_models_directmultistepgbm_init",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".__init__()"
     },
     {
@@ -833,7 +927,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "src_models_gbm_models_directmultistepgbm_fit",
-      "community": 9,
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".fit()"
     },
     {
@@ -843,7 +938,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_models_gbm_models_py_dataframe",
-      "community": 9,
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "dataframe"
     },
     {
@@ -854,6 +950,7 @@
       "_origin": "ast",
       "id": "src_models_gbm_models_directmultistepgbm_predict_row",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".predict_row()"
     },
     {
@@ -864,6 +961,7 @@
       "_origin": "ast",
       "id": "src_models_gbm_models_py_series",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "series"
     },
     {
@@ -874,6 +972,7 @@
       "_origin": "ast",
       "id": "src_models_gbm_models_directmultistepgbm_forecast",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".forecast()"
     },
     {
@@ -883,7 +982,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_models_gbm_models_rationale_1",
-      "community": 2,
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "direct multi-step gradient-boosted tree forecasters (xgboost / catboost): one re"
     },
     {
@@ -893,7 +993,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "src_models_gbm_models_rationale_33",
-      "community": 9,
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "`train_df` must be sorted ascending by date with the most recent         row las"
     },
     {
@@ -904,6 +1005,7 @@
       "_origin": "ast",
       "id": "src_models_gbm_models_rationale_56",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "predict from the last row seen in `fit`, mirroring         sarimaxforecaster/hyb"
     },
     {
@@ -914,36 +1016,40 @@
       "_origin": "ast",
       "id": "src_models_hybrid",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "hybrid.py"
     },
     {
       "label": "HybridForecaster",
       "file_type": "code",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L24",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "src_models_hybrid_hybridforecaster",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "hybridforecaster"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L25",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "src_models_hybrid_hybridforecaster_init",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".__init__()"
     },
     {
       "label": ".fit()",
       "file_type": "code",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L34",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "src_models_hybrid_hybridforecaster_fit",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".fit()"
     },
     {
@@ -954,16 +1060,150 @@
       "_origin": "ast",
       "id": "src_models_hybrid_py_dataframe",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "dataframe"
     },
     {
       "label": ".forecast()",
       "file_type": "code",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L46",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "src_models_hybrid_hybridforecaster_forecast",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".forecast()"
+    },
+    {
+      "label": "HybridForecasterDynamicResidual",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L55",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "hybridforecasterdynamicresidual"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterdynamicresidual_init",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".fit()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterdynamicresidual_fit",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".fit()"
+    },
+    {
+      "label": ".forecast()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L88",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterdynamicresidual_forecast",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".forecast()"
+    },
+    {
+      "label": "HybridForecasterFeatureFusion",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L95",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "hybridforecasterfeaturefusion"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L105",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterfeaturefusion_init",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".fit()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L115",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterfeaturefusion_fit",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".fit()"
+    },
+    {
+      "label": ".forecast()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L134",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterfeaturefusion_forecast",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".forecast()"
+    },
+    {
+      "label": "HybridForecasterBlend",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L146",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterblend",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "hybridforecasterblend"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L164",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterblend_init",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".fit()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L184",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterblend_fit",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": ".fit()"
+    },
+    {
+      "label": ".forecast()",
+      "file_type": "code",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L213",
+      "_origin": "ast",
+      "id": "src_models_hybrid_hybridforecasterblend_forecast",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".forecast()"
     },
     {
@@ -974,7 +1214,41 @@
       "_origin": "ast",
       "id": "src_models_hybrid_rationale_1",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "sarimax + gbm residual-correction hybrid.  sarimax captures trend + annual seaso"
+    },
+    {
+      "label": "Same residual-correction architecture as `HybridForecaster`, but the     residua",
+      "file_type": "rationale",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "src_models_hybrid_rationale_56",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "same residual-correction architecture as `hybridforecaster`, but the     residua"
+    },
+    {
+      "label": "Feeds SARIMAX's own dynamic h-step forecast in as an extra input     feature to",
+      "file_type": "rationale",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L96",
+      "_origin": "ast",
+      "id": "src_models_hybrid_rationale_96",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "feeds sarimax's own dynamic h-step forecast in as an extra input     feature to"
+    },
+    {
+      "label": "Learns a per-horizon linear blend (non-negative-weighted Ridge) of     SARIMAX's",
+      "file_type": "rationale",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L147",
+      "_origin": "ast",
+      "id": "src_models_hybrid_rationale_147",
+      "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
+      "norm_label": "learns a per-horizon linear blend (non-negative-weighted ridge) of     sarimax's"
     },
     {
       "label": "sarimax_model.py",
@@ -984,6 +1258,7 @@
       "_origin": "ast",
       "id": "src_models_sarimax_model",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "sarimax_model.py"
     },
     {
@@ -993,7 +1268,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_models_sarimax_model_select_order",
-      "community": 1,
+      "community": 17,
+      "community_name": "select_order",
       "norm_label": "select_order()"
     },
     {
@@ -1003,7 +1279,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "ndarray",
-      "community": 1,
+      "community": 17,
+      "community_name": "select_order",
       "norm_label": "ndarray"
     },
     {
@@ -1014,6 +1291,7 @@
       "_origin": "ast",
       "id": "src_models_sarimax_model_sarimaxforecaster",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "sarimaxforecaster"
     },
     {
@@ -1024,6 +1302,7 @@
       "_origin": "ast",
       "id": "src_models_sarimax_model_sarimaxforecaster_init",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": ".__init__()"
     },
     {
@@ -1033,7 +1312,8 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "src_models_sarimax_model_sarimaxforecaster_fit",
-      "community": 1,
+      "community": 17,
+      "community_name": "select_order",
       "norm_label": ".fit()"
     },
     {
@@ -1043,7 +1323,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "src_models_sarimax_model_py_dataframe",
-      "community": 1,
+      "community": 17,
+      "community_name": "select_order",
       "norm_label": "dataframe"
     },
     {
@@ -1053,7 +1334,8 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "src_models_sarimax_model_sarimaxforecaster_forecast",
-      "community": 1,
+      "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": ".forecast()"
     },
     {
@@ -1063,8 +1345,20 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "src_models_sarimax_model_sarimaxforecaster_fitted_values",
-      "community": 1,
+      "community": 17,
+      "community_name": "select_order",
       "norm_label": ".fitted_values()"
+    },
+    {
+      "label": ".dynamic_forecast_origins()",
+      "file_type": "code",
+      "source_file": "src/models/sarimax_model.py",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "src_models_sarimax_model_sarimaxforecaster_dynamic_forecast_origins",
+      "community": 17,
+      "community_name": "select_order",
+      "norm_label": ".dynamic_forecast_origins()"
     },
     {
       "label": "SARIMAX baseline: models trend + level with the ARIMA(p,d,q) part, and the annua",
@@ -1074,6 +1368,7 @@
       "_origin": "ast",
       "id": "src_models_sarimax_model_rationale_1",
       "community": 1,
+      "community_name": "SARIMAX & Hybrid Forecasting Core",
       "norm_label": "sarimax baseline: models trend + level with the arima(p,d,q) part, and the annua"
     },
     {
@@ -1083,7 +1378,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "src_models_sarimax_model_rationale_22",
-      "community": 1,
+      "community": 17,
+      "community_name": "select_order",
       "norm_label": "small grid search over (p,d,q), minimizing aic."
     },
     {
@@ -1093,8 +1389,20 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "src_models_sarimax_model_rationale_59",
-      "community": 1,
+      "community": 4,
+      "community_name": "Feature Engineering Functions",
       "norm_label": "forecast `max(horizons)` steps past the end of the training data         used in"
+    },
+    {
+      "label": "For every origin `t` with enough in-sample room (`t + max(horizons)`         wit",
+      "file_type": "rationale",
+      "source_file": "src/models/sarimax_model.py",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "src_models_sarimax_model_rationale_72",
+      "community": 17,
+      "community_name": "select_order",
+      "norm_label": "for every origin `t` with enough in-sample room (`t + max(horizons)`         wit"
     },
     {
       "label": "fetch_weather_data.py",
@@ -1104,6 +1412,7 @@
       "_origin": "ast",
       "id": "utils_fetch_weather_data",
       "community": 8,
+      "community_name": "Weather Data Fetcher",
       "norm_label": "fetch_weather_data.py"
     },
     {
@@ -1114,6 +1423,7 @@
       "_origin": "ast",
       "id": "utils_fetch_weather_data_fetch_district",
       "community": 8,
+      "community_name": "Weather Data Fetcher",
       "norm_label": "fetch_district()"
     },
     {
@@ -1124,6 +1434,7 @@
       "_origin": "ast",
       "id": "utils_fetch_weather_data_main",
       "community": 8,
+      "community_name": "Weather Data Fetcher",
       "norm_label": "main()"
     },
     {
@@ -1134,21 +1445,448 @@
       "_origin": "ast",
       "id": "utils_fetch_weather_data_rationale_1",
       "community": 8,
+      "community_name": "Weather Data Fetcher",
       "norm_label": "fetch daily temperature and rainfall for every sri lankan district (2015-01-01 t"
     },
     {
-      "label": "graphify Knowledge Graph Tool",
-      "file_type": "concept",
+      "label": "CLAUDE.md",
+      "file_type": "document",
       "source_file": "CLAUDE.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "rationale": "Prefer `graphify query`/`path`/`explain` over raw grep or GRAPH_REPORT.md because they return a scoped subgraph, usually much smaller. Read GRAPH_REPORT.md only for broad architecture review or when query/path/explain don't surface enough context. Run `graphify update .` after modifying code to keep the graph current (AST-only, no API cost).",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "claude",
+      "community": 10,
+      "community_name": "graphify Tooling",
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "_origin": "ast",
       "id": "claude_graphify",
       "community": 10,
-      "norm_label": "graphify knowledge graph tool"
+      "community_name": "graphify Tooling",
+      "norm_label": "graphify"
+    },
+    {
+      "label": "MODEL_EVALUATION.md",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "model_evaluation",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "model_evaluation.md"
+    },
+    {
+      "label": "Model Evaluation \u2014 Full Walkthrough",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "model_evaluation_model_evaluation_full_walkthrough",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "model evaluation \u2014 full walkthrough"
+    },
+    {
+      "label": "Prerequisites",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "model_evaluation_prerequisites",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "prerequisites"
+    },
+    {
+      "label": "How to run",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "model_evaluation_how_to_run",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "how to run"
+    },
+    {
+      "label": "What it does, part by part",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "model_evaluation_what_it_does_part_by_part",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "what it does, part by part"
+    },
+    {
+      "label": "Part 1 \u2014 Per-horizon breakdown",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "model_evaluation_part_1_per_horizon_breakdown",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "part 1 \u2014 per-horizon breakdown"
+    },
+    {
+      "label": "Part 2 \u2014 Model diagnostics",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "model_evaluation_part_2_model_diagnostics",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "part 2 \u2014 model diagnostics"
+    },
+    {
+      "label": "Part 3 \u2014 Statistical significance (Diebold-Mariano test)",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "model_evaluation_part_3_statistical_significance_diebold_mariano_test",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "part 3 \u2014 statistical significance (diebold-mariano test)"
+    },
+    {
+      "label": "Outputs",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "model_evaluation_outputs",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "outputs"
+    },
+    {
+      "label": "Findings from the last run",
+      "file_type": "document",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L67",
+      "_origin": "ast",
+      "id": "model_evaluation_findings_from_the_last_run",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "findings from the last run"
+    },
+    {
+      "label": "MODEL_TRAINING.md",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "model_training",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "model_training.md"
+    },
+    {
+      "label": "Model Training \u2014 Full Walkthrough",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "model_training_model_training_full_walkthrough",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "model training \u2014 full walkthrough"
+    },
+    {
+      "label": "1. The problem",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "model_training_1_the_problem",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "1. the problem"
+    },
+    {
+      "label": "2. Where the data comes from, and how it's aligned",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "model_training_2_where_the_data_comes_from_and_how_it_s_aligned",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "2. where the data comes from, and how it's aligned"
+    },
+    {
+      "label": "3. What the pattern analysis found, and why it shapes the model design",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "model_training_3_what_the_pattern_analysis_found_and_why_it_shapes_the_model_design",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "3. what the pattern analysis found, and why it shapes the model design"
+    },
+    {
+      "label": "4. Feature engineering: three families, kept strictly separate",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "model_training_4_feature_engineering_three_families_kept_strictly_separate",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "4. feature engineering: three families, kept strictly separate"
+    },
+    {
+      "label": "Family A \u2014 Deterministic (safe for *any* future date)",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L55",
+      "_origin": "ast",
+      "id": "model_training_family_a_deterministic_safe_for_any_future_date",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "family a \u2014 deterministic (safe for *any* future date)"
+    },
+    {
+      "label": "Family B \u2014 Lagged-only (safe only because they're shifted into the past)",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L61",
+      "_origin": "ast",
+      "id": "model_training_family_b_lagged_only_safe_only_because_they_re_shifted_into_the_past",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "family b \u2014 lagged-only (safe only because they're shifted into the past)"
+    },
+    {
+      "label": "Family C \u2014 Production-phase (GBM-only, richer signal from the same leak-safe production data)",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L69",
+      "_origin": "ast",
+      "id": "model_training_family_c_production_phase_gbm_only_richer_signal_from_the_same_leak_safe_production_data",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "family c \u2014 production-phase (gbm-only, richer signal from the same leak-safe production data)"
+    },
+    {
+      "label": "Why this split exists",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L79",
+      "_origin": "ast",
+      "id": "model_training_why_this_split_exists",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "why this split exists"
+    },
+    {
+      "label": "5. The 11 models, in detail",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L87",
+      "_origin": "ast",
+      "id": "model_training_5_the_11_models_in_detail",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "5. the 11 models, in detail"
+    },
+    {
+      "label": "SARIMAX \u2014 `src/models/sarimax_model.py`",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "model_training_sarimax_src_models_sarimax_model_py",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "sarimax \u2014 `src/models/sarimax_model.py`"
+    },
+    {
+      "label": "XGBoost / CatBoost \u2014 `src/models/gbm_models.py`",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L99",
+      "_origin": "ast",
+      "id": "model_training_xgboost_catboost_src_models_gbm_models_py",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "xgboost / catboost \u2014 `src/models/gbm_models.py`"
+    },
+    {
+      "label": "SARIMAX + XGBoost / SARIMAX + CatBoost hybrids \u2014 `src/models/hybrid.py`",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "model_training_sarimax_xgboost_sarimax_catboost_hybrids_src_models_hybrid_py",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "sarimax + xgboost / sarimax + catboost hybrids \u2014 `src/models/hybrid.py`"
+    },
+    {
+      "label": "6. Data-per-model, at a glance",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "model_training_6_data_per_model_at_a_glance",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "6. data-per-model, at a glance"
+    },
+    {
+      "label": "7. Training process: walk-forward backtesting",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L138",
+      "_origin": "ast",
+      "id": "model_training_7_training_process_walk_forward_backtesting",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "7. training process: walk-forward backtesting"
+    },
+    {
+      "label": "8. Evaluation metrics",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L152",
+      "_origin": "ast",
+      "id": "model_training_8_evaluation_metrics",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "8. evaluation metrics"
+    },
+    {
+      "label": "9. Model selection",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L162",
+      "_origin": "ast",
+      "id": "model_training_9_model_selection",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "9. model selection"
+    },
+    {
+      "label": "10. Actual results (last run, with Family C production-phase features + the 3 hybrid-fix variants)",
+      "file_type": "document",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L168",
+      "_origin": "ast",
+      "id": "model_training_10_actual_results_last_run_with_family_c_production_phase_features_the_3_hybrid_fix_variants",
+      "community": 16,
+      "community_name": "Model Training \u2014 Full Walkthrough",
+      "norm_label": "10. actual results (last run, with family c production-phase features + the 3 hybrid-fix variants)"
+    },
+    {
+      "label": "ReadMe.md",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "**Vegetable Price Prediction model ( Hybrid Architecture )**",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "**vegetable price prediction model ( hybrid architecture )**"
+    },
+    {
+      "label": "Project structure",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "readme_project_structure",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "project structure"
+    },
+    {
+      "label": "Data sources (`data/`)",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "readme_data_sources_data",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "data sources (`data/`)"
+    },
+    {
+      "label": "Methodology",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "readme_methodology",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "methodology"
+    },
+    {
+      "label": "Results (last run)",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "readme_results_last_run",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "results (last run)"
+    },
+    {
+      "label": "Deeper evaluation",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "readme_deeper_evaluation",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "deeper evaluation"
+    },
+    {
+      "label": "Installation",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "readme_installation",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "installation"
+    },
+    {
+      "label": "Running the pipeline",
+      "file_type": "document",
+      "source_file": "ReadMe.md",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "readme_running_the_pipeline",
+      "community": 7,
+      "community_name": "Production Data Loader",
+      "norm_label": "running the pipeline"
     },
     {
       "label": "graphify-out/graph.json",
@@ -1159,9 +1897,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 19,
+      "norm_label": "graphify-out/graph.json",
       "id": "claude_graph_json",
-      "community": 10,
-      "norm_label": "graphify-out/graph.json"
+      "community_name": "graphify-out/graph.json"
     },
     {
       "label": "graphify-out/GRAPH_REPORT.md",
@@ -1172,9 +1911,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 20,
+      "norm_label": "graphify-out/graph_report.md",
       "id": "claude_graph_report",
-      "community": 10,
-      "norm_label": "graphify-out/graph_report.md"
+      "community_name": "graphify-out/GRAPH_REPORT.md"
     },
     {
       "label": "graphify-out/wiki/index.md",
@@ -1185,9 +1925,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 21,
+      "norm_label": "graphify-out/wiki/index.md",
       "id": "claude_wiki_index",
-      "community": 10,
-      "norm_label": "graphify-out/wiki/index.md"
+      "community_name": "graphify-out/wiki/index.md"
     },
     {
       "label": "SARIMAX (Seasonal ARIMA with eXogenous regressors)",
@@ -1199,9 +1940,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Wins where the annual cycle + fuel-price relationship is doing most of the explanatory work, without needing the full ML feature set. Uses only the vegetable's own price history plus 6 Fourier columns \u2014 no fuel, weather, or production data. Seasonality handled via Fourier exog rather than the native seasonal (P,D,Q,52) term, which is numerically unstable and slow on weekly data.",
+      "community": 43,
+      "norm_label": "sarimax (seasonal arima with exogenous regressors)",
       "id": "model_training_sarimax",
-      "community": 2,
-      "norm_label": "sarimax (seasonal arima with exogenous regressors)"
+      "community_name": "SARIMAX (Seasonal ARIMA with eXogenous regressors)"
     },
     {
       "label": "XGBoost Model",
@@ -1213,9 +1955,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Wins where price behavior is less cleanly seasonal/linear. Uses the full feature set (Family A + Family B): Fourier, calendar, price lags/rolling stats, lagged fuel/weather/production. Fixed hyperparameters (300 trees, depth 4, learning rate 0.05, subsampling) chosen to avoid overfitting on ~450-500 training rows per vegetable, not tuned per-vegetable.",
+      "community": 52,
+      "norm_label": "xgboost model",
       "id": "model_training_xgboost",
-      "community": 2,
-      "norm_label": "xgboost model"
+      "community_name": "XGBoost Model"
     },
     {
       "label": "CatBoost Model",
@@ -1227,9 +1970,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Same feature set and hyperparameter philosophy as XGBoost; wins for Pumpkin in the last run.",
+      "community": 27,
+      "norm_label": "catboost model",
       "id": "model_training_catboost",
-      "community": 2,
-      "norm_label": "catboost model"
+      "community_name": "CatBoost Model"
     },
     {
       "label": "SARIMAX + XGBoost Hybrid",
@@ -1241,9 +1985,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Residual-correction hybrid did not beat its own simpler components for any of the 6 vegetables on the final holdout \u2014 a documented finding, not a code failure. Attributed to using SARIMAX's one-step in-sample fitted value as the residual training anchor rather than a true dynamic h-step-ahead forecast (the standard, cheap version of this technique in ARIMA+ML hybrid literature).",
+      "community": 45,
+      "norm_label": "sarimax + xgboost hybrid",
       "id": "model_training_sarimax_xgboost_hybrid",
-      "community": 2,
-      "norm_label": "sarimax + xgboost hybrid"
+      "community_name": "SARIMAX + XGBoost Hybrid"
     },
     {
       "label": "SARIMAX + CatBoost Hybrid",
@@ -1255,9 +2000,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Same residual-correction design and same negative result as the SARIMAX+XGBoost hybrid: never won on holdout for any vegetable.",
+      "community": 44,
+      "norm_label": "sarimax + catboost hybrid",
       "id": "model_training_sarimax_catboost_hybrid",
-      "community": 2,
-      "norm_label": "sarimax + catboost hybrid"
+      "community_name": "SARIMAX + CatBoost Hybrid"
     },
     {
       "label": "Direct Multi-Step Forecasting",
@@ -1269,9 +2015,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Four independent regressors trained per vegetable, one per horizon (h1-h4), instead of recursively feeding one prediction into the next, to avoid compounding error.",
+      "community": 29,
+      "norm_label": "direct multi-step forecasting",
       "id": "model_training_direct_multi_step_forecasting",
-      "community": 2,
-      "norm_label": "direct multi-step forecasting"
+      "community_name": "Direct Multi-Step Forecasting"
     },
     {
       "label": "Walk-Forward (Expanding Window) Backtesting",
@@ -1283,9 +2030,10 @@
       "author": null,
       "contributor": null,
       "rationale": "76 weeks near the end of each vegetable's series used for folds (19 folds, 4-week steps); final 52 weeks singled out as the headline holdout used for model selection. Expensive (every fold refits every model from scratch) but the only way to know if accuracy is a fluke of one period or a repeatable pattern.",
+      "community": 49,
+      "norm_label": "walk-forward (expanding window) backtesting",
       "id": "model_training_walk_forward_backtesting",
-      "community": 3,
-      "norm_label": "walk-forward (expanding window) backtesting"
+      "community_name": "Walk-Forward (Expanding Window) Backtesting"
     },
     {
       "label": "STL Decomposition",
@@ -1297,9 +2045,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Trend/seasonal/residual split (period=52) on every vegetable's price series confirms a real annual seasonal cycle sits on top of a slower trend.",
+      "community": 47,
+      "norm_label": "stl decomposition",
       "id": "model_training_stl_decomposition",
-      "community": 2,
-      "norm_label": "stl decomposition"
+      "community_name": "STL Decomposition"
     },
     {
       "label": "ADF/KPSS Stationarity Tests",
@@ -1311,9 +2060,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Agree for all 6 vegetables that the raw price series is non-stationary (ADF can't reject unit root; KPSS rejects stationarity).",
+      "community": 23,
+      "norm_label": "adf/kpss stationarity tests",
       "id": "model_training_adf_kpss_stationarity_tests",
-      "community": 1,
-      "norm_label": "adf/kpss stationarity tests"
+      "community_name": "ADF/KPSS Stationarity Tests"
     },
     {
       "label": "ACF/PACF Analysis",
@@ -1325,9 +2075,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Used as a sanity check on the SARIMAX order search, not as a hard constraint.",
+      "community": 22,
+      "norm_label": "acf/pacf analysis",
       "id": "model_training_acf_pacf_analysis",
-      "community": 1,
-      "norm_label": "acf/pacf analysis"
+      "community_name": "ACF/PACF Analysis"
     },
     {
       "label": "Fuel/Weather Correlation Analysis",
@@ -1339,9 +2090,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Fuel prices correlate with retail price at 0.56-0.85 across all 6 vegetables (plausibly transport-cost passthrough). Weather correlates much more weakly (~0.2-0.3 precipitation, near zero temperature).",
+      "community": 28,
+      "norm_label": "fuel/weather correlation analysis",
       "id": "model_training_correlation_analysis",
-      "community": 2,
-      "norm_label": "fuel/weather correlation analysis"
+      "community_name": "Fuel/Weather Correlation Analysis"
     },
     {
       "label": "Fourier Feature Terms",
@@ -1353,9 +2105,10 @@
       "author": null,
       "contributor": null,
       "rationale": "3 harmonics of sin/cos waves with a 52-week period; deterministic so computable for any future week; the only exogenous input SARIMAX uses because the alternative (native seasonal term) is numerically unstable and slow on weekly data.",
+      "community": 32,
+      "norm_label": "fourier feature terms",
       "id": "model_training_fourier_features",
-      "community": 2,
-      "norm_label": "fourier feature terms"
+      "community_name": "Fourier Feature Terms"
     },
     {
       "label": "Feature Family A \u2014 Deterministic",
@@ -1367,9 +2120,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Fourier terms plus calendar features (week_of_year, month, quarter) \u2014 always knowable in advance, safe for any future date.",
+      "community": 30,
+      "norm_label": "feature family a \u2014 deterministic",
       "id": "model_training_feature_family_a_deterministic",
-      "community": 2,
-      "norm_label": "feature family a \u2014 deterministic"
+      "community_name": "Feature Family A \u2014 Deterministic"
     },
     {
       "label": "Feature Family B \u2014 Lagged-only",
@@ -1381,9 +2135,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Central design rule: never let a model see information it couldn't have at forecast time. Price lags, rolling stats, and lagged fuel/weather/production features are shifted into the past so ML/hybrid models never see future values, keeping all 5 models evaluated on a realistic, leakage-free basis.",
+      "community": 31,
+      "norm_label": "feature family b \u2014 lagged-only",
       "id": "model_training_feature_family_b_lagged",
-      "community": 2,
-      "norm_label": "feature family b \u2014 lagged-only"
+      "community_name": "Feature Family B \u2014 Lagged-only"
     },
     {
       "label": "Production-Data Leakage Trap",
@@ -1395,9 +2150,10 @@
       "author": null,
       "contributor": null,
       "rationale": "A season's total tonnage isn't known until after harvest finishes plus a reporting delay; the code only reveals a season's total 30 days after its actual end date (Maha ~Mar 31, Yala ~Sep 30), otherwise the previous season's number is retained \u2014 preventing the backtest from silently knowing a number it couldn't know in real time.",
+      "community": 40,
+      "norm_label": "production-data leakage trap",
       "id": "model_training_production_leakage_trap",
-      "community": 9,
-      "norm_label": "production-data leakage trap"
+      "community_name": "Production-Data Leakage Trap"
     },
     {
       "label": "AIC Grid Search Order Selection",
@@ -1409,9 +2165,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Grid search over p\u2208{0,1,2}, d\u2208{0,1}, q\u2208{0,1,2}, picking the lowest AIC; runs fresh every backtest fold rather than being hand-picked once.",
+      "community": 24,
+      "norm_label": "aic grid search order selection",
       "id": "model_training_aic_order_selection",
-      "community": 1,
-      "norm_label": "aic grid search order selection"
+      "community_name": "AIC Grid Search Order Selection"
     },
     {
       "label": "MAE \u2014 Mean Absolute Error",
@@ -1422,9 +2179,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 36,
+      "norm_label": "mae \u2014 mean absolute error",
       "id": "model_training_mae",
-      "community": 3,
-      "norm_label": "mae \u2014 mean absolute error"
+      "community_name": "MAE \u2014 Mean Absolute Error"
     },
     {
       "label": "RMSE \u2014 Root Mean Squared Error",
@@ -1435,9 +2193,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 42,
+      "norm_label": "rmse \u2014 root mean squared error",
       "id": "model_training_rmse",
-      "community": 3,
-      "norm_label": "rmse \u2014 root mean squared error"
+      "community_name": "RMSE \u2014 Root Mean Squared Error"
     },
     {
       "label": "MAPE \u2014 Mean Absolute Percentage Error",
@@ -1449,9 +2208,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Used to rank and select models because it's comparable across vegetables with very different price levels (e.g. Carrot ~Rs. 287/kg vs Pumpkin ~Rs. 159/kg).",
+      "community": 37,
+      "norm_label": "mape \u2014 mean absolute percentage error",
       "id": "model_training_mape",
-      "community": 3,
-      "norm_label": "mape \u2014 mean absolute percentage error"
+      "community_name": "MAPE \u2014 Mean Absolute Percentage Error"
     },
     {
       "label": "Model Selection Rule",
@@ -1463,9 +2223,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Rank 5 models by holdout MAPE per vegetable; if another model is within 1.5 MAPE points of the best, prefer the simpler (non-hybrid) model since added complexity isn't worth carrying unless clearly winning.",
+      "community": 38,
+      "norm_label": "model selection rule",
       "id": "model_training_model_selection_rule",
-      "community": 3,
-      "norm_label": "model selection rule"
+      "community_name": "Model Selection Rule"
     },
     {
       "label": "GBM Direct Multi-Step Leakage Bug Fix",
@@ -1477,9 +2238,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Naively reading the price_h4 column off the last training row is dangerous because that value was computed by looking 4 rows ahead in the full series, possibly into the test period. Fix: for horizon h, drop the last h rows so only in-slice targets are used.",
-      "id": "model_training_gbm_leakage_bug",
       "community": 9,
-      "norm_label": "gbm direct multi-step leakage bug fix"
+      "norm_label": "gbm direct multi-step leakage bug fix",
+      "id": "model_training_gbm_leakage_bug",
+      "community_name": "Leakage Bug Fixes & Rationale"
     },
     {
       "label": "Lag-52 Price Feature",
@@ -1491,9 +2253,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Captures 'what was the price around this time last year' \u2014 a direct, cheap way to encode seasonality for tree models that can't natively model cycles.",
+      "community": 34,
+      "norm_label": "lag-52 price feature",
       "id": "model_training_lag_52_feature",
-      "community": 2,
-      "norm_label": "lag-52 price feature"
+      "community_name": "Lag-52 Price Feature"
     },
     {
       "label": "vegetable_prices.csv",
@@ -1504,9 +2267,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 48,
+      "norm_label": "vegetable_prices.csv",
       "id": "model_training_vegetable_prices_csv",
-      "community": 0,
-      "norm_label": "vegetable_prices.csv"
+      "community_name": "vegetable_prices.csv"
     },
     {
       "label": "fuel_data_weekly.csv",
@@ -1517,9 +2281,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 33,
+      "norm_label": "fuel_data_weekly.csv",
       "id": "model_training_fuel_data_weekly_csv",
-      "community": 0,
-      "norm_label": "fuel_data_weekly.csv"
+      "community_name": "fuel_data_weekly.csv"
     },
     {
       "label": "weather_data.csv",
@@ -1530,9 +2295,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 51,
+      "norm_label": "weather_data.csv",
       "id": "model_training_weather_data_csv",
-      "community": 8,
-      "norm_label": "weather_data.csv"
+      "community_name": "weather_data.csv"
     },
     {
       "label": "6 Production CSVs (Department of Agriculture)",
@@ -1543,9 +2309,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 39,
+      "norm_label": "6 production csvs (department of agriculture)",
       "id": "model_training_production_csvs",
-      "community": 0,
-      "norm_label": "6 production csvs (department of agriculture)"
+      "community_name": "6 Production CSVs (Department of Agriculture)"
     },
     {
       "label": "Leeks (vegetable)",
@@ -1557,9 +2324,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Winner: SARIMAX, holdout MAPE 9.8% \u2014 lowest error of all six vegetables.",
+      "community": 35,
+      "norm_label": "leeks (vegetable)",
       "id": "model_training_leeks",
-      "community": 2,
-      "norm_label": "leeks (vegetable)"
+      "community_name": "Leeks (vegetable)"
     },
     {
       "label": "Snake Gourd (vegetable)",
@@ -1571,9 +2339,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Winner: SARIMAX, holdout MAPE 10.9%.",
+      "community": 46,
+      "norm_label": "snake gourd (vegetable)",
       "id": "model_training_snake_gourd",
-      "community": 2,
-      "norm_label": "snake gourd (vegetable)"
+      "community_name": "Snake Gourd (vegetable)"
     },
     {
       "label": "Cabbage (vegetable)",
@@ -1585,9 +2354,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Winner: SARIMAX, holdout MAPE 12.8%.",
+      "community": 25,
+      "norm_label": "cabbage (vegetable)",
       "id": "model_training_cabbage",
-      "community": 2,
-      "norm_label": "cabbage (vegetable)"
+      "community_name": "Cabbage (vegetable)"
     },
     {
       "label": "Pumpkin (vegetable)",
@@ -1599,9 +2369,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Winner: CatBoost, holdout MAPE 13.1%. Average price ~Rs. 159/kg.",
+      "community": 41,
+      "norm_label": "pumpkin (vegetable)",
       "id": "model_training_pumpkin",
-      "community": 2,
-      "norm_label": "pumpkin (vegetable)"
+      "community_name": "Pumpkin (vegetable)"
     },
     {
       "label": "Brinjals (vegetable)",
@@ -1613,9 +2384,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Winner: XGBoost, holdout MAPE 16.1%.",
-      "id": "model_training_brinjals",
       "community": 2,
-      "norm_label": "brinjals (vegetable)"
+      "norm_label": "brinjals (vegetable)",
+      "id": "model_training_brinjals",
+      "community_name": "Vegetable Models & Feature Strategy"
     },
     {
       "label": "Carrot (vegetable)",
@@ -1627,9 +2399,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Winner: XGBoost, holdout MAPE 18.3% \u2014 hardest vegetable to predict overall (18-31% MAPE across every model type), likely more volatile supply. Average price ~Rs. 287/kg. Flagged as needing further investigation before relying on its forecasts operationally.",
+      "community": 26,
+      "norm_label": "carrot (vegetable)",
       "id": "model_training_carrot",
-      "community": 2,
-      "norm_label": "carrot (vegetable)"
+      "community_name": "Carrot (vegetable)"
     },
     {
       "label": "MODEL_TRAINING.md \u2014 Full Walkthrough",
@@ -1640,9 +2413,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 50,
+      "norm_label": "model_training.md \u2014 full walkthrough",
       "id": "model_training_walkthrough",
-      "community": 0,
-      "norm_label": "model_training.md \u2014 full walkthrough"
+      "community_name": "MODEL_TRAINING.md \u2014 Full Walkthrough"
     },
     {
       "label": "src/model_training.ipynb",
@@ -1653,9 +2427,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 18,
+      "norm_label": "src/model_training.ipynb",
       "id": "src_model_training",
-      "community": 0,
-      "norm_label": "src/model_training.ipynb"
+      "community_name": "src/model_training.ipynb"
     },
     {
       "label": "src/process_data.ipynb",
@@ -1666,9 +2441,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 59,
+      "norm_label": "src/process_data.ipynb",
       "id": "src_process_data",
-      "community": 0,
-      "norm_label": "src/process_data.ipynb"
+      "community_name": "src/process_data.ipynb"
     },
     {
       "label": "Vegetable Price Prediction Model (Hybrid Architecture)",
@@ -1680,9 +2456,10 @@
       "author": null,
       "contributor": null,
       "rationale": "Combines SARIMAX (statistical time-series) with gradient-boosted trees (XGBoost, CatBoost), evaluated both standalone and as residual-correction hybrids, for 4-week-ahead weekly retail-price forecasting of six Sri Lankan vegetables (Brinjals, Cabbage, Carrot, Leeks, Pumpkin, Snake Gourd).",
+      "community": 55,
+      "norm_label": "vegetable price prediction model (hybrid architecture)",
       "id": "readme_vegetable_price_prediction_project",
-      "community": 0,
-      "norm_label": "vegetable price prediction model (hybrid architecture)"
+      "community_name": "Vegetable Price Prediction Model (Hybrid Architecture)"
     },
     {
       "label": "OpenMP Runtime (libomp)",
@@ -1694,9 +2471,10 @@
       "author": null,
       "contributor": null,
       "rationale": "xgboost/catboost require the OpenMP runtime on macOS, which isn't installed by pip; must `brew install libomp`.",
+      "community": 53,
+      "norm_label": "openmp runtime (libomp)",
       "id": "readme_libomp",
-      "community": 2,
-      "norm_label": "openmp runtime (libomp)"
+      "community_name": "OpenMP Runtime (libomp)"
     },
     {
       "label": "processed_weekly_panel.csv",
@@ -1707,9 +2485,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 54,
+      "norm_label": "processed_weekly_panel.csv",
       "id": "readme_processed_weekly_panel_csv",
-      "community": 0,
-      "norm_label": "processed_weekly_panel.csv"
+      "community_name": "processed_weekly_panel.csv"
     },
     {
       "label": "pandas==3.0.3",
@@ -1720,9 +2499,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_pandas",
       "community": 0,
-      "norm_label": "pandas==3.0.3"
+      "norm_label": "pandas==3.0.3",
+      "id": "requirements_pandas",
+      "community_name": "Weekly Panel Data Pipeline"
     },
     {
       "label": "numpy==2.4.6",
@@ -1733,9 +2513,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_numpy",
       "community": 4,
-      "norm_label": "numpy==2.4.6"
+      "norm_label": "numpy==2.4.6",
+      "id": "requirements_numpy",
+      "community_name": "Feature Engineering Functions"
     },
     {
       "label": "scipy==1.17.1",
@@ -1746,9 +2527,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_scipy",
       "community": 3,
-      "norm_label": "scipy==1.17.1"
+      "norm_label": "scipy==1.17.1",
+      "id": "requirements_scipy",
+      "community_name": "Evaluation Metrics & Backtesting"
     },
     {
       "label": "statsmodels==0.14.6",
@@ -1759,9 +2541,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 57,
+      "norm_label": "statsmodels==0.14.6",
       "id": "requirements_statsmodels",
-      "community": 1,
-      "norm_label": "statsmodels==0.14.6"
+      "community_name": "statsmodels==0.14.6"
     },
     {
       "label": "scikit-learn==1.9.0",
@@ -1772,9 +2555,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_scikit_learn",
       "community": 3,
-      "norm_label": "scikit-learn==1.9.0"
+      "norm_label": "scikit-learn==1.9.0",
+      "id": "requirements_scikit_learn",
+      "community_name": "Evaluation Metrics & Backtesting"
     },
     {
       "label": "xgboost==3.2.0",
@@ -1785,9 +2569,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 58,
+      "norm_label": "xgboost==3.2.0",
       "id": "requirements_xgboost",
-      "community": 2,
-      "norm_label": "xgboost==3.2.0"
+      "community_name": "xgboost==3.2.0"
     },
     {
       "label": "catboost==1.2.10",
@@ -1798,9 +2583,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 56,
+      "norm_label": "catboost==1.2.10",
       "id": "requirements_catboost",
-      "community": 2,
-      "norm_label": "catboost==1.2.10"
+      "community_name": "catboost==1.2.10"
     },
     {
       "label": "matplotlib==3.11.0",
@@ -1811,9 +2597,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 18,
+      "norm_label": "matplotlib==3.11.0",
       "id": "requirements_matplotlib",
-      "community": 0,
-      "norm_label": "matplotlib==3.11.0"
+      "community_name": "src/model_training.ipynb"
     },
     {
       "label": "seaborn==0.13.2",
@@ -1824,9 +2611,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 18,
+      "norm_label": "seaborn==0.13.2",
       "id": "requirements_seaborn",
-      "community": 0,
-      "norm_label": "seaborn==0.13.2"
+      "community_name": "src/model_training.ipynb"
     },
     {
       "label": "openpyxl==3.1.2",
@@ -1837,9 +2625,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
+      "community": 0,
+      "norm_label": "openpyxl==3.1.2",
       "id": "requirements_openpyxl",
-      "community": 7,
-      "norm_label": "openpyxl==3.1.2"
+      "community_name": "Weekly Panel Data Pipeline"
     },
     {
       "label": "requests==2.31.0",
@@ -1850,9 +2639,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_requests",
       "community": 8,
-      "norm_label": "requests==2.31.0"
+      "norm_label": "requests==2.31.0",
+      "id": "requirements_requests",
+      "community_name": "Weather Data Fetcher"
     },
     {
       "label": "openmeteo-requests==1.0.0",
@@ -1863,9 +2653,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_openmeteo_requests",
       "community": 8,
-      "norm_label": "openmeteo-requests==1.0.0"
+      "norm_label": "openmeteo-requests==1.0.0",
+      "id": "requirements_openmeteo_requests",
+      "community_name": "Weather Data Fetcher"
     },
     {
       "label": "retry-requests==2.0.0",
@@ -1876,9 +2667,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "requirements_retry_requests",
       "community": 8,
-      "norm_label": "retry-requests==2.0.0"
+      "norm_label": "retry-requests==2.0.0",
+      "id": "requirements_retry_requests",
+      "community_name": "Weather Data Fetcher"
     },
     {
       "label": "Holdout Actual vs Predicted Forecasts (6-crop grid)",
@@ -1889,9 +2681,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_chart",
       "community": 6,
-      "norm_label": "holdout actual vs predicted forecasts (6-crop grid)"
+      "norm_label": "holdout actual vs predicted forecasts (6-crop grid)",
+      "id": "models_holdout_actual_vs_predicted_chart",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Brinjals 1-Week-Ahead Holdout Forecast Subplot",
@@ -1902,9 +2695,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_brinjals",
       "community": 6,
-      "norm_label": "brinjals 1-week-ahead holdout forecast subplot"
+      "norm_label": "brinjals 1-week-ahead holdout forecast subplot",
+      "id": "models_holdout_actual_vs_predicted_brinjals",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Cabbage 1-Week-Ahead Holdout Forecast Subplot",
@@ -1915,9 +2709,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_cabbage",
       "community": 6,
-      "norm_label": "cabbage 1-week-ahead holdout forecast subplot"
+      "norm_label": "cabbage 1-week-ahead holdout forecast subplot",
+      "id": "models_holdout_actual_vs_predicted_cabbage",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Carrot 1-Week-Ahead Holdout Forecast Subplot",
@@ -1928,9 +2723,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_carrot",
       "community": 6,
-      "norm_label": "carrot 1-week-ahead holdout forecast subplot"
+      "norm_label": "carrot 1-week-ahead holdout forecast subplot",
+      "id": "models_holdout_actual_vs_predicted_carrot",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Leeks 1-Week-Ahead Holdout Forecast Subplot",
@@ -1941,9 +2737,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_leeks",
       "community": 6,
-      "norm_label": "leeks 1-week-ahead holdout forecast subplot"
+      "norm_label": "leeks 1-week-ahead holdout forecast subplot",
+      "id": "models_holdout_actual_vs_predicted_leeks",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Pumpkin 1-Week-Ahead Holdout Forecast Subplot",
@@ -1954,9 +2751,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_pumpkin",
       "community": 6,
-      "norm_label": "pumpkin 1-week-ahead holdout forecast subplot"
+      "norm_label": "pumpkin 1-week-ahead holdout forecast subplot",
+      "id": "models_holdout_actual_vs_predicted_pumpkin",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Snake Gourd 1-Week-Ahead Holdout Forecast Subplot",
@@ -1967,9 +2765,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_snake_gourd",
       "community": 6,
-      "norm_label": "snake gourd 1-week-ahead holdout forecast subplot"
+      "norm_label": "snake gourd 1-week-ahead holdout forecast subplot",
+      "id": "models_holdout_actual_vs_predicted_snake_gourd",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "CatBoost Forecasting Model",
@@ -1980,9 +2779,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_catboost_model",
       "community": 6,
-      "norm_label": "catboost forecasting model"
+      "norm_label": "catboost forecasting model",
+      "id": "models_holdout_actual_vs_predicted_catboost_model",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "SARIMAX Forecasting Model",
@@ -1993,9 +2793,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_sarimax_model",
       "community": 6,
-      "norm_label": "sarimax forecasting model"
+      "norm_label": "sarimax forecasting model",
+      "id": "models_holdout_actual_vs_predicted_sarimax_model",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "SARIMAX+CatBoost Hybrid Ensemble Model",
@@ -2006,9 +2807,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_sarimax_catboost_model",
       "community": 6,
-      "norm_label": "sarimax+catboost hybrid ensemble model"
+      "norm_label": "sarimax+catboost hybrid ensemble model",
+      "id": "models_holdout_actual_vs_predicted_sarimax_catboost_model",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "SARIMAX+XGBoost Hybrid Ensemble Model",
@@ -2019,9 +2821,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_sarimax_xgboost_model",
       "community": 6,
-      "norm_label": "sarimax+xgboost hybrid ensemble model"
+      "norm_label": "sarimax+xgboost hybrid ensemble model",
+      "id": "models_holdout_actual_vs_predicted_sarimax_xgboost_model",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "XGBoost Forecasting Model",
@@ -2032,9 +2835,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_actual_vs_predicted_xgboost_model",
       "community": 6,
-      "norm_label": "xgboost forecasting model"
+      "norm_label": "xgboost forecasting model",
+      "id": "models_holdout_actual_vs_predicted_xgboost_model",
+      "community_name": "Holdout Forecast Visualization"
     },
     {
       "label": "Holdout MAPE Comparison Chart (by Crop)",
@@ -2045,9 +2849,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_chart",
       "community": 5,
-      "norm_label": "holdout mape comparison chart (by crop)"
+      "norm_label": "holdout mape comparison chart (by crop)",
+      "id": "models_holdout_mape_comparison_chart",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "MAPE (Mean Absolute Percentage Error) Metric",
@@ -2058,9 +2863,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_mape_metric",
       "community": 5,
-      "norm_label": "mape (mean absolute percentage error) metric"
+      "norm_label": "mape (mean absolute percentage error) metric",
+      "id": "models_holdout_mape_comparison_mape_metric",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "XGBoost Model",
@@ -2071,9 +2877,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_xgboost",
       "community": 5,
-      "norm_label": "xgboost model"
+      "norm_label": "xgboost model",
+      "id": "models_holdout_mape_comparison_xgboost",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "CatBoost Model",
@@ -2084,9 +2891,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_catboost",
       "community": 5,
-      "norm_label": "catboost model"
+      "norm_label": "catboost model",
+      "id": "models_holdout_mape_comparison_catboost",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "SARIMAX Model",
@@ -2097,9 +2905,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_sarimax",
       "community": 5,
-      "norm_label": "sarimax model"
+      "norm_label": "sarimax model",
+      "id": "models_holdout_mape_comparison_sarimax",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "SARIMAX+CatBoost Hybrid Model",
@@ -2110,9 +2919,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_sarimax_catboost",
       "community": 5,
-      "norm_label": "sarimax+catboost hybrid model"
+      "norm_label": "sarimax+catboost hybrid model",
+      "id": "models_holdout_mape_comparison_sarimax_catboost",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "SARIMAX+XGBoost Hybrid Model",
@@ -2123,9 +2933,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_sarimax_xgboost",
       "community": 5,
-      "norm_label": "sarimax+xgboost hybrid model"
+      "norm_label": "sarimax+xgboost hybrid model",
+      "id": "models_holdout_mape_comparison_sarimax_xgboost",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "Brinjals Crop MAPE Comparison",
@@ -2136,9 +2947,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_brinjals",
       "community": 5,
-      "norm_label": "brinjals crop mape comparison"
+      "norm_label": "brinjals crop mape comparison",
+      "id": "models_holdout_mape_comparison_brinjals",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "Cabbage Crop MAPE Comparison",
@@ -2149,9 +2961,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_cabbage",
       "community": 5,
-      "norm_label": "cabbage crop mape comparison"
+      "norm_label": "cabbage crop mape comparison",
+      "id": "models_holdout_mape_comparison_cabbage",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "Carrot Crop MAPE Comparison",
@@ -2162,9 +2975,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_carrot",
       "community": 5,
-      "norm_label": "carrot crop mape comparison"
+      "norm_label": "carrot crop mape comparison",
+      "id": "models_holdout_mape_comparison_carrot",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "Leeks Crop MAPE Comparison",
@@ -2175,9 +2989,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_leeks",
       "community": 5,
-      "norm_label": "leeks crop mape comparison"
+      "norm_label": "leeks crop mape comparison",
+      "id": "models_holdout_mape_comparison_leeks",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "Pumpkin Crop MAPE Comparison",
@@ -2188,9 +3003,10 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_pumpkin",
       "community": 5,
-      "norm_label": "pumpkin crop mape comparison"
+      "norm_label": "pumpkin crop mape comparison",
+      "id": "models_holdout_mape_comparison_pumpkin",
+      "community_name": "Holdout MAPE Comparison Chart"
     },
     {
       "label": "Snake Gourd Crop MAPE Comparison",
@@ -2201,22 +3017,13 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "models_holdout_mape_comparison_snake_gourd",
       "community": 5,
-      "norm_label": "snake gourd crop mape comparison"
+      "norm_label": "snake gourd crop mape comparison",
+      "id": "models_holdout_mape_comparison_snake_gourd",
+      "community_name": "Holdout MAPE Comparison Chart"
     }
   ],
   "links": [
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_data_build_panel"
-    },
     {
       "relation": "conceptually_related_to",
       "confidence": "INFERRED",
@@ -2226,46 +3033,6 @@
       "weight": 1.0,
       "source": "requirements_pandas",
       "target": "src_data_build_panel"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_data_build_panel",
-      "target": "model_training_fuel_data_weekly_csv"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_data_build_panel",
-      "target": "model_training_production_csvs"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_data_build_panel",
-      "target": "model_training_vegetable_prices_csv"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_data_build_panel",
-      "target": "model_training_weather_data_csv"
     },
     {
       "relation": "contains",
@@ -2390,7 +3157,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L140",
+      "source_location": "L185",
       "weight": 1.0,
       "source": "src_features_engineering",
       "target": "src_data_build_panel",
@@ -2416,26 +3183,6 @@
       "source": "src_data_build_panel_rationale_23",
       "target": "src_data_build_panel_seasonal_supply_feature",
       "confidence_score": 1.0
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_data_build_panel_seasonal_supply_feature",
-      "target": "model_training_production_csvs"
-    },
-    {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_data_build_panel_seasonal_supply_feature",
-      "target": "model_training_production_leakage_trap"
     },
     {
       "relation": "references",
@@ -2541,21 +3288,11 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L140",
+      "source_location": "L185",
       "weight": 1.0,
       "source": "src_features_engineering",
       "target": "src_data_build_panel_build_weekly_panel",
       "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_data_load_fuel"
     },
     {
       "relation": "contains",
@@ -2600,16 +3337,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_data_load_prices"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/data/load_prices.py",
@@ -2650,16 +3377,6 @@
       "source": "src_data_load_prices_load_prices",
       "target": "src_data_load_prices_py_path",
       "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_data_load_production"
     },
     {
       "relation": "conceptually_related_to",
@@ -2851,16 +3568,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_data_load_weather"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/data/load_weather.py",
@@ -2901,46 +3608,6 @@
       "source": "src_data_load_weather_load_weather_national_weekly",
       "target": "src_data_load_weather_py_path",
       "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_mae",
-      "target": "src_evaluation_metrics"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_mape",
-      "target": "src_evaluation_metrics"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_rmse",
-      "target": "src_evaluation_metrics"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_evaluation_metrics"
     },
     {
       "relation": "conceptually_related_to",
@@ -3129,26 +3796,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_evaluation_metrics_walk_forward_backtest",
-      "target": "model_training_walk_forward_backtesting"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_features_engineering"
-    },
-    {
       "relation": "conceptually_related_to",
       "confidence": "INFERRED",
       "confidence_score": 0.65,
@@ -3202,10 +3849,20 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L98",
+      "source_location": "L141",
       "weight": 1.0,
       "source": "src_features_engineering",
       "target": "src_features_engineering_add_multistep_targets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/engineering.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "src_features_engineering",
+      "target": "src_features_engineering_add_production_phase_features",
       "confidence_score": 1.0
     },
     {
@@ -3222,7 +3879,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L112",
+      "source_location": "L155",
       "weight": 1.0,
       "source": "src_features_engineering",
       "target": "src_features_engineering_build_feature_matrix",
@@ -3275,7 +3932,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L120",
+      "source_location": "L163",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_add_calendar_features",
@@ -3319,9 +3976,20 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L98",
+      "source_location": "L141",
       "weight": 1.0,
       "source": "src_features_engineering_add_multistep_targets",
+      "target": "src_features_engineering_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/engineering.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "src_features_engineering_add_production_phase_features",
       "target": "src_features_engineering_py_dataframe",
       "confidence_score": 1.0
     },
@@ -3341,7 +4009,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L112",
+      "source_location": "L155",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_py_dataframe",
@@ -3424,21 +4092,22 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "implements",
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
+      "source_file": "src/features/engineering.py",
+      "source_location": "L125",
       "weight": 1.0,
-      "source": "src_features_engineering_add_fourier_features",
-      "target": "model_training_fourier_features"
+      "source": "src_features_engineering_add_production_phase_features",
+      "target": "src_features_engineering_py_datetimeindex",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L121",
+      "source_location": "L164",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_add_fourier_features",
@@ -3459,7 +4128,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L122",
+      "source_location": "L165",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_add_lag_features",
@@ -3470,7 +4139,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L124",
+      "source_location": "L167",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_add_rolling_features",
@@ -3481,7 +4150,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L125",
+      "source_location": "L168",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_add_lagged_exog_features",
@@ -3502,10 +4171,10 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L126",
+      "source_location": "L169",
       "weight": 1.0,
       "source": "src_features_engineering_build_feature_matrix",
-      "target": "src_features_engineering_add_multistep_targets",
+      "target": "src_features_engineering_add_production_phase_features",
       "confidence_score": 1.0
     },
     {
@@ -3515,6 +4184,17 @@
       "source_location": "L101",
       "weight": 1.0,
       "source": "src_features_engineering_rationale_101",
+      "target": "src_features_engineering_add_production_phase_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/engineering.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "src_features_engineering_build_feature_matrix",
       "target": "src_features_engineering_add_multistep_targets",
       "confidence_score": 1.0
     },
@@ -3522,61 +4202,21 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/features/engineering.py",
-      "source_location": "L118",
+      "source_location": "L144",
       "weight": 1.0,
-      "source": "src_features_engineering_rationale_118",
-      "target": "src_features_engineering_build_feature_matrix",
+      "source": "src_features_engineering_rationale_144",
+      "target": "src_features_engineering_add_multistep_targets",
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
+      "source_file": "src/features/engineering.py",
+      "source_location": "L161",
       "weight": 1.0,
-      "source": "model_training_catboost",
-      "target": "src_models_gbm_models"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_xgboost",
-      "target": "src_models_gbm_models"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_models_gbm_models"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "requirements_catboost",
-      "target": "src_models_gbm_models"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "requirements_xgboost",
-      "target": "src_models_gbm_models"
+      "source": "src_features_engineering_rationale_161",
+      "target": "src_features_engineering_build_feature_matrix",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3613,7 +4253,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L20",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "src_models_hybrid",
       "target": "src_models_gbm_models",
@@ -3629,6 +4269,28 @@
       "source": "src_models_gbm_models_directmultistepgbm_fit",
       "target": "src_models_gbm_models_make_regressor",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "src_models_hybrid",
+      "target": "src_models_gbm_models_make_regressor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion_fit",
+      "target": "src_models_gbm_models_make_regressor"
     },
     {
       "relation": "method",
@@ -3675,7 +4337,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L20",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "src_models_hybrid",
       "target": "src_models_gbm_models_directmultistepgbm",
@@ -3685,7 +4347,7 @@
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L20",
+      "source_location": "L22",
       "weight": 0.8,
       "source": "src_models_hybrid_hybridforecaster",
       "target": "src_models_gbm_models_directmultistepgbm",
@@ -3697,20 +4359,73 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/models/hybrid.py",
-      "source_location": "L31",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "src_models_hybrid_hybridforecaster_init",
       "target": "src_models_gbm_models_directmultistepgbm"
     },
     {
-      "relation": "implements",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L22",
+      "weight": 0.8,
+      "source": "src_models_hybrid_hybridforecasterblend",
+      "target": "src_models_gbm_models_directmultistepgbm",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L192",
       "weight": 1.0,
-      "source": "src_models_gbm_models_directmultistepgbm_fit",
-      "target": "model_training_gbm_leakage_bug"
+      "source": "src_models_hybrid_hybridforecasterblend_fit",
+      "target": "src_models_gbm_models_directmultistepgbm"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterblend_init",
+      "target": "src_models_gbm_models_directmultistepgbm"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L22",
+      "weight": 0.8,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "target": "src_models_gbm_models_directmultistepgbm",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual_init",
+      "target": "src_models_gbm_models_directmultistepgbm"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L22",
+      "weight": 0.8,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "target": "src_models_gbm_models_directmultistepgbm",
+      "confidence_score": 0.5
     },
     {
       "relation": "references",
@@ -3766,43 +4481,43 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L26",
       "weight": 1.0,
-      "source": "model_training_sarimax_catboost_hybrid",
-      "target": "src_models_hybrid"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_sarimax_xgboost_hybrid",
-      "target": "src_models_hybrid"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_models_hybrid"
+      "source": "src_models_hybrid",
+      "target": "src_models_hybrid_hybridforecaster",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L24",
+      "source_location": "L146",
       "weight": 1.0,
       "source": "src_models_hybrid",
-      "target": "src_models_hybrid_hybridforecaster",
+      "target": "src_models_hybrid_hybridforecasterblend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "src_models_hybrid",
+      "target": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "src_models_hybrid",
+      "target": "src_models_hybrid_hybridforecasterfeaturefusion",
       "confidence_score": 1.0
     },
     {
@@ -3810,7 +4525,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L21",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "src_models_hybrid",
       "target": "src_models_sarimax_model",
@@ -3821,7 +4536,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L21",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "src_models_hybrid",
       "target": "src_models_sarimax_model_sarimaxforecaster",
@@ -3841,7 +4556,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L34",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "src_models_hybrid_hybridforecaster",
       "target": "src_models_hybrid_hybridforecaster_fit",
@@ -3851,7 +4566,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L46",
+      "source_location": "L48",
       "weight": 1.0,
       "source": "src_models_hybrid_hybridforecaster",
       "target": "src_models_hybrid_hybridforecaster_forecast",
@@ -3861,7 +4576,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L25",
+      "source_location": "L27",
       "weight": 1.0,
       "source": "src_models_hybrid_hybridforecaster",
       "target": "src_models_hybrid_hybridforecaster_init",
@@ -3871,7 +4586,7 @@
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L21",
+      "source_location": "L23",
       "weight": 0.8,
       "source": "src_models_hybrid_hybridforecaster",
       "target": "src_models_sarimax_model_sarimaxforecaster",
@@ -3883,17 +4598,28 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/models/hybrid.py",
-      "source_location": "L30",
+      "source_location": "L32",
       "weight": 1.0,
       "source": "src_models_hybrid_hybridforecaster_init",
       "target": "src_models_sarimax_model_sarimaxforecaster"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecaster_fit",
+      "target": "src_models_hybrid_hybridforecasterblend_fit",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "src/models/hybrid.py",
-      "source_location": "L34",
+      "source_location": "L36",
       "weight": 1.0,
       "source": "src_models_hybrid_hybridforecaster_fit",
       "target": "src_models_hybrid_py_dataframe",
@@ -3901,33 +4627,274 @@
     },
     {
       "relation": "references",
+      "context": "parameter_type",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L184",
       "weight": 1.0,
-      "source": "model_training_sarimax",
-      "target": "src_models_sarimax_model"
+      "source": "src_models_hybrid_hybridforecasterblend_fit",
+      "target": "src_models_hybrid_py_dataframe",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
+      "context": "parameter_type",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L73",
       "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_models_sarimax_model"
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual_fit",
+      "target": "src_models_hybrid_py_dataframe",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion_fit",
+      "target": "src_models_hybrid_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecaster_forecast",
+      "target": "src_models_hybrid_hybridforecasterblend_forecast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "target": "src_models_hybrid_hybridforecasterdynamicresidual_fit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "target": "src_models_hybrid_hybridforecasterdynamicresidual_forecast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "target": "src_models_hybrid_hybridforecasterdynamicresidual_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L23",
+      "weight": 0.8,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "target": "src_models_sarimax_model_sarimaxforecaster",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "src_models_hybrid_rationale_56",
+      "target": "src_models_hybrid_hybridforecasterdynamicresidual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L69",
       "weight": 1.0,
-      "source": "requirements_statsmodels",
-      "target": "src_models_sarimax_model"
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual_init",
+      "target": "src_models_sarimax_model_sarimaxforecaster"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual_fit",
+      "target": "src_models_hybrid_hybridforecasterblend_fit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterdynamicresidual_forecast",
+      "target": "src_models_hybrid_hybridforecasterblend_forecast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "target": "src_models_hybrid_hybridforecasterfeaturefusion_fit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "target": "src_models_hybrid_hybridforecasterfeaturefusion_forecast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "target": "src_models_hybrid_hybridforecasterfeaturefusion_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L23",
+      "weight": 0.8,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "target": "src_models_sarimax_model_sarimaxforecaster",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "src_models_hybrid_rationale_96",
+      "target": "src_models_hybrid_hybridforecasterfeaturefusion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion_init",
+      "target": "src_models_sarimax_model_sarimaxforecaster"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion_fit",
+      "target": "src_models_hybrid_hybridforecasterblend_fit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterfeaturefusion_forecast",
+      "target": "src_models_hybrid_hybridforecasterblend_forecast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L184",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterblend",
+      "target": "src_models_hybrid_hybridforecasterblend_fit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L213",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterblend",
+      "target": "src_models_hybrid_hybridforecasterblend_forecast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterblend",
+      "target": "src_models_hybrid_hybridforecasterblend_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L23",
+      "weight": 0.8,
+      "source": "src_models_hybrid_hybridforecasterblend",
+      "target": "src_models_sarimax_model_sarimaxforecaster",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "src_models_hybrid_rationale_147",
+      "target": "src_models_hybrid_hybridforecasterblend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/models/hybrid.py",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "src_models_hybrid_hybridforecasterblend_init",
+      "target": "src_models_sarimax_model_sarimaxforecaster"
     },
     {
       "relation": "contains",
@@ -3981,16 +4948,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "src_models_sarimax_model_select_order",
-      "target": "model_training_aic_order_selection"
-    },
-    {
       "relation": "references",
       "context": "parameter_type",
       "confidence": "EXTRACTED",
@@ -4010,6 +4967,16 @@
       "weight": 1.0,
       "source": "src_models_sarimax_model_sarimaxforecaster_fitted_values",
       "target": "ndarray",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/sarimax_model.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "src_models_sarimax_model_sarimaxforecaster",
+      "target": "src_models_sarimax_model_sarimaxforecaster_dynamic_forecast_origins",
       "confidence_score": 1.0
     },
     {
@@ -4064,6 +5031,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/models/sarimax_model.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "src_models_sarimax_model_sarimaxforecaster_dynamic_forecast_origins",
+      "target": "src_models_sarimax_model_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/models/sarimax_model.py",
@@ -4074,14 +5052,14 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
+      "source_file": "src/models/sarimax_model.py",
+      "source_location": "L72",
       "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "utils_fetch_weather_data"
+      "source": "src_models_sarimax_model_rationale_72",
+      "target": "src_models_sarimax_model_sarimaxforecaster_dynamic_forecast_origins",
+      "confidence_score": 1.0
     },
     {
       "relation": "shares_data_with",
@@ -4112,16 +5090,6 @@
       "weight": 1.0,
       "source": "requirements_retry_requests",
       "target": "utils_fetch_weather_data"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "utils_fetch_weather_data",
-      "target": "model_training_weather_data_csv"
     },
     {
       "relation": "contains",
@@ -4165,294 +5133,394 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": "CLAUDE.md",
-      "source_location": null,
+      "source_location": "L1",
       "weight": 1.0,
-      "source": "claude_graphify",
-      "target": "claude_graph_json"
+      "source": "claude",
+      "target": "claude_graphify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "model_evaluation",
+      "target": "model_evaluation_model_evaluation_full_walkthrough",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "CLAUDE.md",
-      "source_location": null,
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L3",
       "weight": 1.0,
-      "source": "claude_graphify",
-      "target": "claude_graph_report"
+      "source": "model_evaluation",
+      "target": "model_training",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_graphify",
-      "target": "claude_wiki_index"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_cabbage",
-      "target": "model_training_sarimax"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_feature_family_a_deterministic",
-      "target": "model_training_sarimax"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_leeks",
-      "target": "model_training_sarimax"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_sarimax",
-      "target": "model_training_fourier_features"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_sarimax_catboost_hybrid",
-      "target": "model_training_sarimax"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_sarimax_xgboost_hybrid",
-      "target": "model_training_sarimax"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_snake_gourd",
-      "target": "model_training_sarimax"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_brinjals",
-      "target": "model_training_xgboost"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_carrot",
-      "target": "model_training_xgboost"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_feature_family_b_lagged",
-      "target": "model_training_xgboost"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_sarimax_xgboost_hybrid",
-      "target": "model_training_xgboost"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_xgboost",
-      "target": "model_training_direct_multi_step_forecasting"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_catboost",
-      "target": "model_training_direct_multi_step_forecasting"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_feature_family_b_lagged",
-      "target": "model_training_catboost"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_pumpkin",
-      "target": "model_training_catboost"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_sarimax_catboost_hybrid",
-      "target": "model_training_catboost"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_model_selection_rule",
-      "target": "model_training_walk_forward_backtesting"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_stl_decomposition",
-      "target": "model_training_fourier_features"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_stl_decomposition",
-      "target": "model_training_lag_52_feature"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_adf_kpss_stationarity_tests",
-      "target": "model_training_aic_order_selection"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_acf_pacf_analysis",
-      "target": "model_training_aic_order_selection"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_correlation_analysis",
-      "target": "model_training_feature_family_b_lagged"
-    },
-    {
-      "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_production_leakage_trap",
-      "target": "model_training_gbm_leakage_bug"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "MODEL_TRAINING.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "model_training_mape",
-      "target": "model_training_model_selection_rule"
-    },
-    {
-      "relation": "cites",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": "ReadMe.md",
-      "source_location": null,
+      "source_location": "L80",
       "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "model_training_walkthrough"
+      "source": "readme",
+      "target": "model_evaluation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "model_evaluation_model_evaluation_full_walkthrough",
+      "target": "model_evaluation_findings_from_the_last_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "model_evaluation_model_evaluation_full_walkthrough",
+      "target": "model_evaluation_how_to_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "model_evaluation_model_evaluation_full_walkthrough",
+      "target": "model_evaluation_outputs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "model_evaluation_model_evaluation_full_walkthrough",
+      "target": "model_evaluation_prerequisites",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "model_evaluation_model_evaluation_full_walkthrough",
+      "target": "model_evaluation_what_it_does_part_by_part",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "model_evaluation_what_it_does_part_by_part",
+      "target": "model_evaluation_part_1_per_horizon_breakdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "model_evaluation_what_it_does_part_by_part",
+      "target": "model_evaluation_part_2_model_diagnostics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_EVALUATION.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "model_evaluation_what_it_does_part_by_part",
+      "target": "model_evaluation_part_3_statistical_significance_diebold_mariano_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "model_training",
+      "target": "model_training_model_training_full_walkthrough",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": "ReadMe.md",
-      "source_location": null,
+      "source_location": "L46",
       "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_model_training"
+      "source": "readme",
+      "target": "model_training",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_10_actual_results_last_run_with_family_c_production_phase_features_the_3_hybrid_fix_variants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_1_the_problem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_2_where_the_data_comes_from_and_how_it_s_aligned",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_3_what_the_pattern_analysis_found_and_why_it_shapes_the_model_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_4_feature_engineering_three_families_kept_strictly_separate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_5_the_11_models_in_detail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_6_data_per_model_at_a_glance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L138",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_7_training_process_walk_forward_backtesting",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_8_evaluation_metrics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "model_training_model_training_full_walkthrough",
+      "target": "model_training_9_model_selection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "model_training_4_feature_engineering_three_families_kept_strictly_separate",
+      "target": "model_training_family_a_deterministic_safe_for_any_future_date",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "model_training_4_feature_engineering_three_families_kept_strictly_separate",
+      "target": "model_training_family_b_lagged_only_safe_only_because_they_re_shifted_into_the_past",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "model_training_4_feature_engineering_three_families_kept_strictly_separate",
+      "target": "model_training_family_c_production_phase_gbm_only_richer_signal_from_the_same_leak_safe_production_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "model_training_4_feature_engineering_three_families_kept_strictly_separate",
+      "target": "model_training_why_this_split_exists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "model_training_5_the_11_models_in_detail",
+      "target": "model_training_sarimax_src_models_sarimax_model_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "model_training_5_the_11_models_in_detail",
+      "target": "model_training_sarimax_xgboost_sarimax_catboost_hybrids_src_models_hybrid_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MODEL_TRAINING.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "model_training_5_the_11_models_in_detail",
+      "target": "model_training_xgboost_catboost_src_models_gbm_models_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_data_sources_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_deeper_evaluation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_installation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_methodology",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_project_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_results_last_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "ReadMe.md",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "readme_vegetable_price_prediction_model_hybrid_architecture",
+      "target": "readme_running_the_pipeline",
+      "confidence_score": 1.0
     },
     {
       "relation": "conceptually_related_to",
@@ -4473,46 +5541,6 @@
       "weight": 1.0,
       "source": "requirements_seaborn",
       "target": "src_model_training"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_processed_weekly_panel_csv",
-      "target": "src_process_data"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "readme_vegetable_price_prediction_project",
-      "target": "src_process_data"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "requirements_catboost",
-      "target": "readme_libomp"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ReadMe.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "requirements_xgboost",
-      "target": "readme_libomp"
     },
     {
       "relation": "references",
@@ -5256,5 +6284,6 @@
       "confidence_score": 0.85,
       "source_file": "models/holdout_mape_comparison.png"
     }
-  ]
+  ],
+  "built_at_commit": "cfe6493672a45bfb59657a943a534fdee4e6cfaa"
 }
