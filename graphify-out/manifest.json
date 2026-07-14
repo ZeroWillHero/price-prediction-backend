@@ -1,0 +1,127 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1784012274.0833886,
+    "ast_hash": "8003812bce2c3d3a02350ec8d94edd7a",
+    "semantic_hash": "8003812bce2c3d3a02350ec8d94edd7a"
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1784013688.425043,
+    "ast_hash": "70d3dab3c9eb0c7a4c9ee3822f2ff2de",
+    "semantic_hash": "70d3dab3c9eb0c7a4c9ee3822f2ff2de"
+  },
+  "src/__init__.py": {
+    "mtime": 1784004713.25162,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/catboost_info/catboost_training.json": {
+    "mtime": 1784011609.3434293,
+    "ast_hash": "95eaf90c1ad1d7709a8acc844f39ab45",
+    "semantic_hash": "95eaf90c1ad1d7709a8acc844f39ab45"
+  },
+  "src/data/__init__.py": {
+    "mtime": 1784004713.2516758,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/data/build_panel.py": {
+    "mtime": 1784005326.0723286,
+    "ast_hash": "a8130415fd5092a58113c4bb9fba5cd3",
+    "semantic_hash": "a8130415fd5092a58113c4bb9fba5cd3"
+  },
+  "src/data/load_fuel.py": {
+    "mtime": 1784005203.565421,
+    "ast_hash": "aae01b0b60de4a234361e088cc0b0b1c",
+    "semantic_hash": "aae01b0b60de4a234361e088cc0b0b1c"
+  },
+  "src/data/load_prices.py": {
+    "mtime": 1784005056.681224,
+    "ast_hash": "44be87f951e878eb4b83e495e35884b2",
+    "semantic_hash": "44be87f951e878eb4b83e495e35884b2"
+  },
+  "src/data/load_production.py": {
+    "mtime": 1784004736.6561277,
+    "ast_hash": "c703b44c3a3d8f9e2321286f4109faf0",
+    "semantic_hash": "c703b44c3a3d8f9e2321286f4109faf0"
+  },
+  "src/data/load_weather.py": {
+    "mtime": 1784005226.0527139,
+    "ast_hash": "39ec4b9e225721985969a36aa646e60e",
+    "semantic_hash": "39ec4b9e225721985969a36aa646e60e"
+  },
+  "src/evaluation/__init__.py": {
+    "mtime": 1784004713.2518172,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/evaluation/metrics.py": {
+    "mtime": 1784005699.1920195,
+    "ast_hash": "763e6b96dc837fd24ffe33a266c00b87",
+    "semantic_hash": "763e6b96dc837fd24ffe33a266c00b87"
+  },
+  "src/features/__init__.py": {
+    "mtime": 1784004713.2517245,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/features/engineering.py": {
+    "mtime": 1784005494.2162995,
+    "ast_hash": "f1a1efdf6b80f677a7a171652823b565",
+    "semantic_hash": "f1a1efdf6b80f677a7a171652823b565"
+  },
+  "src/models/__init__.py": {
+    "mtime": 1784004713.251769,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/models/gbm_models.py": {
+    "mtime": 1784005775.6947026,
+    "ast_hash": "b149c26348fa6731554c74e8af8868c4",
+    "semantic_hash": "b149c26348fa6731554c74e8af8868c4"
+  },
+  "src/models/hybrid.py": {
+    "mtime": 1784005589.673681,
+    "ast_hash": "1818208a32753194fa009c7a61cbac3e",
+    "semantic_hash": "1818208a32753194fa009c7a61cbac3e"
+  },
+  "src/models/sarimax_model.py": {
+    "mtime": 1784005834.1054118,
+    "ast_hash": "59b337960011f3b2cc6a5ae202eb46c8",
+    "semantic_hash": "59b337960011f3b2cc6a5ae202eb46c8"
+  },
+  "utils/fetch_weather_data.py": {
+    "mtime": 1784001409.8904066,
+    "ast_hash": "6c4b5491684883b067fc2f980db26c7a",
+    "semantic_hash": "6c4b5491684883b067fc2f980db26c7a"
+  },
+  "CLAUDE.md": {
+    "mtime": 1784012142.2864022,
+    "ast_hash": "82efb97a359f5c7290bf2513d14686be",
+    "semantic_hash": "82efb97a359f5c7290bf2513d14686be"
+  },
+  "MODEL_TRAINING.md": {
+    "mtime": 1784011964.6138892,
+    "ast_hash": "531ac4beb019ce08f3a9b3ae42fa174b",
+    "semantic_hash": "531ac4beb019ce08f3a9b3ae42fa174b"
+  },
+  "ReadMe.md": {
+    "mtime": 1784011978.6847384,
+    "ast_hash": "166bf70bb57321ad7cdef3579ed8b83b",
+    "semantic_hash": "166bf70bb57321ad7cdef3579ed8b83b"
+  },
+  "requirements.txt": {
+    "mtime": 1784008134.8987484,
+    "ast_hash": "2e90d21e7af1fd0037a44b9640a90e52",
+    "semantic_hash": "2e90d21e7af1fd0037a44b9640a90e52"
+  },
+  "models/holdout_actual_vs_predicted.png": {
+    "mtime": 1784011604.1851187,
+    "ast_hash": "3cbac0979e3a1e8c9102534bfe4ff1c8",
+    "semantic_hash": "3cbac0979e3a1e8c9102534bfe4ff1c8"
+  },
+  "models/holdout_mape_comparison.png": {
+    "mtime": 1784011603.6405175,
+    "ast_hash": "49a6747047f5a833c23ca262a255c5ed",
+    "semantic_hash": "49a6747047f5a833c23ca262a255c5ed"
+  }
+}
