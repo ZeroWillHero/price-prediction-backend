@@ -16,7 +16,8 @@ import pandas as pd
 DEFAULT_LAGS = (1, 2, 4, 8, 12, 52)
 DEFAULT_ROLLING_WINDOWS = (4, 12)
 DEFAULT_EXOG_LAGS = (1, 2, 4)
-EXOG_COLS = ("petrol92_price", "diesel_price", "temp_max", "temp_min", "precipitation", "last_season_production_mt")
+EXOG_COLS = ("petrol92_price", "diesel_price", "temp_max", "temp_min", "precipitation", "last_season_production_mt", "supply_index")
+SEASONAL_INDEX_TREND_WINDOW = 52
 
 
 def add_calendar_features(df: pd.DataFrame, date_col: str = "week_start") -> pd.DataFrame:
@@ -95,6 +96,34 @@ def add_lagged_exog_features(
     return df
 
 
+def add_seasonal_index_feature(
+    df: pd.DataFrame,
+    target_col: str = "retail_price",
+    group_col: str = "vegetable",
+    trend_window: int = SEASONAL_INDEX_TREND_WINDOW,
+) -> pd.DataFrame:
+    """Classical ratio-to-moving-average seasonal index: for each
+    (vegetable, week-of-year), how far above/below its own trailing trend
+    price tends to sit that week, based only on *prior* years -- a data-driven
+    complement to the deterministic Fourier terms above.
+
+    Leakage-safe by construction: a row's own year is never used to compute
+    its own index value (the per-(vegetable, week-of-year) average is shifted
+    by one before being read), and only strictly earlier years ever
+    contribute, never the current or a future year."""
+    df = df.sort_values([group_col, "week_start"]).copy()
+    trend = df.groupby(group_col)[target_col].shift(1).groupby(df[group_col]).transform(
+        lambda s: s.rolling(trend_window, min_periods=trend_window // 2).mean()
+    )
+    ratio = df[target_col] / trend
+
+    week_of_year = df["week_start"].dt.isocalendar().week.astype(int)
+    df[f"{target_col}_seasonal_index"] = (
+        ratio.groupby([df[group_col], week_of_year]).transform(lambda s: s.shift(1).expanding().mean())
+    )
+    return df
+
+
 def add_multistep_targets(
     df: pd.DataFrame, target_col: str = "retail_price", group_col: str = "vegetable", horizons=(1, 2, 3, 4)
 ) -> tuple[pd.DataFrame, list[str]]:
@@ -123,6 +152,7 @@ def build_feature_matrix(
     df = add_lag_features(df, target_col="wholesale_price", group_col=group_col)
     df = add_rolling_features(df, target_col=target_col, group_col=group_col)
     df = add_lagged_exog_features(df, group_col=group_col)
+    df = add_seasonal_index_feature(df, target_col=target_col, group_col=group_col)
     df, target_cols = add_multistep_targets(df, target_col=target_col, group_col=group_col, horizons=horizons)
 
     feature_cols = [
@@ -131,7 +161,7 @@ def build_feature_matrix(
         if c.endswith(tuple(f"_lag{lag}" for lag in set(DEFAULT_LAGS) | set(DEFAULT_EXOG_LAGS)))
         or c.startswith("fourier_")
         or c.endswith(("rollmean4", "rollmean12", "rollstd4", "rollstd12"))
-        or c in ("week_of_year", "month", "quarter")
+        or c in ("week_of_year", "month", "quarter", f"{target_col}_seasonal_index")
     ]
     return df, feature_cols, target_cols
 

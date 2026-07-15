@@ -19,10 +19,16 @@ SEASON_END_MONTH_DAY = {"maha": (3, 31), "yala": (9, 30)}
 REPORTING_LAG_DAYS = 30  # a season's total isn't knowable until some weeks after harvest ends
 
 
-def _seasonal_supply_feature(production_national: pd.DataFrame, vegetable: str, week_starts: pd.DatetimeIndex) -> pd.Series:
-    """For each week, the national production total (MT) of the most
-    recently *completed and reportable* season -- never a season still in
-    progress, to avoid leaking future supply information into the panel."""
+def _seasonal_supply_feature(
+    production_national: pd.DataFrame, vegetable: str, week_starts: pd.DatetimeIndex
+) -> tuple[pd.Series, pd.Series]:
+    """For each week, (1) the national production total (MT) of the most
+    recently *completed and reportable* season, and (2) that season's
+    supply_index -- its production relative to the expanding average of all
+    *strictly prior* seasons for this vegetable (never the current season's
+    own value, so a below-average season doesn't partly explain itself).
+    Both are backward-only: never a season still in progress, to avoid
+    leaking future supply information into the panel."""
     seasons = production_national[
         (production_national["vegetable"] == vegetable) & (production_national["season"].isin(SEASON_END_MONTH_DAY))
     ].copy()
@@ -33,16 +39,18 @@ def _seasonal_supply_feature(production_national: pd.DataFrame, vegetable: str, 
     )
     seasons["available_from"] = seasons["season_end"] + pd.Timedelta(days=REPORTING_LAG_DAYS)
     seasons = seasons.sort_values("available_from")
+    seasons["supply_index"] = seasons["production_mt"] / seasons["production_mt"].expanding().mean().shift(1)
 
     weeks_df = pd.DataFrame({"week_start": week_starts}).sort_values("week_start")
     merged = pd.merge_asof(
         weeks_df,
-        seasons[["available_from", "production_mt"]],
+        seasons[["available_from", "production_mt", "supply_index"]],
         left_on="week_start",
         right_on="available_from",
         direction="backward",
     )
-    return merged.set_index("week_start")["production_mt"].rename("last_season_production_mt")
+    merged = merged.set_index("week_start")
+    return merged["production_mt"].rename("last_season_production_mt"), merged["supply_index"].rename("supply_index")
 
 
 def build_weekly_panel() -> pd.DataFrame:
@@ -57,9 +65,10 @@ def build_weekly_panel() -> pd.DataFrame:
 
     supply_frames = []
     for vegetable, g in panel.groupby("vegetable"):
-        supply = _seasonal_supply_feature(production_national, vegetable, pd.DatetimeIndex(g["week_start"]))
+        production_mt, supply_index = _seasonal_supply_feature(production_national, vegetable, pd.DatetimeIndex(g["week_start"]))
         g = g.set_index("week_start")
-        g["last_season_production_mt"] = supply
+        g["last_season_production_mt"] = production_mt
+        g["supply_index"] = supply_index
         supply_frames.append(g.reset_index())
 
     panel = pd.concat(supply_frames, ignore_index=True).sort_values(["vegetable", "week_start"]).reset_index(drop=True)
